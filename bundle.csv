@@ -196942,13 +196942,13 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,Such power dwells within?,Такая сила таится внутри?
 4,MSGDATA,I'm stronger than before.,Я стала сильнее.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I must get stronger.,Мне нужно стать сильнее.
+4,MSGDATA,I must get stronger.,Я стану ещё сильнее.
 4,MSGDATA,My ambitions are within reach.,Мои амбиции вот-вот исполнятся.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I must keep aiming higher.,Мне нужно продолжать стремиться к большему.
 4,MSGDATA,Only the strong succeed.,Бессильный ничего не добьётся.
-4,MSGDATA,A consequence of the blood I've spilled.,Плоды пролитой крови.
-4,MSGDATA,Progress suits me well.,Успех меня вполне устраивает.
+4,MSGDATA,A consequence of the blood I've spilled.,Я всего лишь привык отнимать жизни.
+4,MSGDATA,Progress suits me well.,А я не топчусь на месте!
 4,MSGDATA,I'm that much closer to my goal.,Я стал ближе к своей цели.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Any experience is worth having.,Каждый опыт ценен.
@@ -196957,8 +196957,8 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,Always getting stronger.,Всегда становлюсь сильнее.
 4,MSGDATA,I'll take all the strength I can get.,Даже немного силы мне в помощь.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I think I'm improving.,"Думаю, я развиваюсь."
-4,MSGDATA,I think I'm improving.,"Думаю, я развиваюсь."
+4,MSGDATA,I think I'm improving.,"Я чувствую, как развиваюсь."
+4,MSGDATA,I think I'm improving.,"Я чувствую, как развиваюсь."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,"Pretty good, don't ya think?","Неплохо, не находите?"
 4,MSGDATA,That's a win for everyone.,Все в выигрыше.
@@ -196978,8 +196978,8 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,"Stronger, huh? We'll see.","Становлюсь сильнее, да? Посмотрим."
 4,MSGDATA,I fight and grow stronger. Only natural.,В бою я становлюсь сильнее — это естественно.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I'll stick with it.,Это я оставлю.
-4,MSGDATA,I'll keep moving forward.,Я неуклонно двигаюсь вперёд.
+4,MSGDATA,I'll stick with it.,Я буду продолжать в том же духе!
+4,MSGDATA,I'll keep moving forward.,"Постепенно, шаг за шагом..."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,This is what a real man looks like.,Именно так выглядит настоящий мужчина.
 4,MSGDATA,Need to pull my weight.,Нельзя отставать.
@@ -197247,10 +197247,10 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 отдаляю смерть..."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I'm getting stronger. I can feel it.,"Я чувствую, как становлюсь сильнее."
-4,MSGDATA,"With this strength, I can protect them all.","Я не позволю никому умереть. Моя сила служит
-этой цели."
+4,MSGDATA,"With this strength, I can protect them all.","Я не позволю никому умереть. 
+Моя сила служит этой цели."
 4,MSGDATA,My strength is in the service of revenge.,Вся эта сила служит скорби.
-4,MSGDATA,I expected as much.,Как и ожидалось.
+4,MSGDATA,I expected as much.,Этого я и ожидал.
 4,MSGDATA,More battles means more strength.,Больше битв — больше силы.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,This strength will serve Lady Edelgard well!,Это сила хорошо послужит леди Эдельгард!
@@ -197259,10 +197259,10 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,The noble standard.,Благородный стандарт.
 4,MSGDATA,I'm continuing to improve.,Тренировка для рывка вперёд.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,If only my research had such results.,"Если бы только мои исследования давали 
-такие результаты."
-4,MSGDATA,If only progress didn't require so much work.,"Если бы только мои исследования давали 
-такие результаты."
+4,MSGDATA,If only my research had such results.,"Как жаль, что нельзя стать сильнее,
+занимаясь только наукой."
+4,MSGDATA,If only progress didn't require so much work.,"Как жаль, что нельзя стать сильнее,
+занимаясь только наукой."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Now I can do so much better!,Теперь я могу делать всё гораздо лучше!
 4,MSGDATA,The results speak for themselves.,Результаты говорят сами за себя.
@@ -197312,8 +197312,8 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,I wonder how much more I can learn.,"Интересно, сколько ещё я могу узнать."
 4,MSGDATA,I want to learn even more.,Я хочу стать ещё сильнее!
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,"I'm still a delicate flower, you know.","Я всё ещё нежный цветок, знаете ли."
-4,MSGDATA,I still have a long way to go.,Мне предстоит ещё долгий путь.
+4,MSGDATA,"I'm still a delicate flower, you know.",Всё равно я остаюсь хрупкой девушкой!
+4,MSGDATA,I still have a long way to go.,Мне ещё предстоит долгий путь.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Can't get comfortable.,Мне этого не хватает.
 4,MSGDATA,I'll keep pushing myself.,"Дисциплина, только и всего!"
@@ -197546,23 +197546,23 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,Another step forward.,Ещё один... шаг вперёд?
 4,MSGDATA,There is still room for improvement.,Есть куда расти.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,One step at a time...,Шаг за шагом...
+4,MSGDATA,One step at a time...,"Похоже, это ещё один шаг вперёд."
 4,MSGDATA,I've no time to idle.,Нет времени на праздность.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I will get stronger yet!,Я стану ещё сильнее!
 4,MSGDATA,I won't stop marching onward.,Я не перестану двигаться вперёд.
 4,MSGDATA,"With each kill, more monstrous...",Всё чудовищнее с каждым убийством...
-4,MSGDATA,I'm not done yet.,На этом я не остановлюсь
+4,MSGDATA,I'm not done yet.,"Вы же не думаете, что я на этом остановлюсь?"
 4,MSGDATA,The weak fall. The strong live.,"Слабые умирают, сильные живут... 
 Реальность битвы."
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I still have a long way to go.,Мне предстоит ещё долгий путь.
+4,MSGDATA,I still have a long way to go.,Мне ещё предстоит долгий путь.
 4,MSGDATA,Not my goal but a means to an end.,"Это не моя цель, но средство её достижения."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Greatness awaits me.,Меня ждёт величие.
 4,MSGDATA,Greatness awaits me.,Меня ждёт величие.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,It's simple logic.,Опыт ведёт к росту — это логично.
+4,MSGDATA,It's simple logic.,Опыт ведёт к саморазвитию — это логично.
 4,MSGDATA,Battle does have its benefits.,Постоянные битвы делают сильнее... это тоже логично.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I'm just gettin' started!,Я могу стать ещё сильнее!
@@ -197584,8 +197584,8 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,I have improved.,Теперь я лучше.
 4,MSGDATA,Strength never betrays.,Сила не предаст.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I have so far left to go.,Предстоит ещё многое.
-4,MSGDATA,I'm getting closer to my goals.,Я стал немного ближе к своей цели.
+4,MSGDATA,I have so far left to go.,Мне ещё далеко до идеала.
+4,MSGDATA,I'm getting closer to my goals.,Стал ли я хоть немного ближе к своей цели?
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Guess I've gotten better.,"Наверное, улучшение есть."
 4,MSGDATA,I sense an improvement.,"Я стал немного сильнее, а?"
@@ -197615,7 +197615,7 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,Is this power really mine?,Действительно ли эта сила моя?
 4,MSGDATA,I'm really gaining confidence.,Я чувствую себя увереннее.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I think... Yeah. I'm definitely tougher.,Я думаю... Да. Я определенно крепче.
+4,MSGDATA,I think... Yeah. I'm definitely tougher.,"Похоже, я стала чуточку сильнее."
 4,MSGDATA,"Hm, yep. I'm stronger now.",А я как будто снова стала сильнее!
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I'm aiming high.,Я целюсь далеко.
@@ -197849,7 +197849,7 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,I'm not setting a very good example.,Я подаю не очень хороший пример...
 4,MSGDATA,Not my best.,Не лучший результат.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,That won't do at all.,Так не пойдёт.
+4,MSGDATA,That won't do at all.,Так никуда не годится... Обидно.
 4,MSGDATA,It's not enough!,Этого недостаточно!
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Slow and steady.,"Медленно, но верно."
@@ -197916,7 +197916,7 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,I won't let this hold me back.,Я не буду унывать...
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Oh dear. Maybe I was too lazy.,"Ой, что-то я совсем обленилась..."
-4,MSGDATA,Not quite what I'd hoped for.,"Не то, на что я надеялась."
+4,MSGDATA,Not quite what I'd hoped for.,"Это не совсем то, на что я надеялась."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Can I get a do-over?,А можно по-другому?
 4,MSGDATA,I got cocky.,"Это трудный путь, да?"
