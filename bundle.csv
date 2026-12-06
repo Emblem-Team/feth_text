@@ -21267,28 +21267,28 @@ living under Garreg Mach Monastery.","Люди с разными предыст�
 0,MSGDATA,Crest of Chevalier,Герб Шевалье
 0,MSGDATA,Crest of Lamine,Герб Ламин
 0,MSGDATA,Crest of Flames,Герб Пламени
-0,MSGDATA,Minor Crest of Ernest,Малый герб Эрнеста
-0,MSGDATA,Minor Crest of Macuil,Малый герб Макуила
-0,MSGDATA,Minor Crest of Seiros,Малый герб Сейрос
-0,MSGDATA,Minor Crest of Dominic,Малый герб Доминика
-0,MSGDATA,Minor Crest of Fraldarius,Малый герб Фральдариуса
-0,MSGDATA,Minor Crest of Noa,Малый герб Ноа
-0,MSGDATA,Minor Crest of Cethleann,Малый герб Кетеленн
-0,MSGDATA,Minor Crest of Daphnel,Малый герб Дафнель
-0,MSGDATA,Minor Crest of Blaiddyd,Малый герб Бладуд
-0,MSGDATA,Minor Crest of Gloucester,Малый герб Глостера
-0,MSGDATA,Minor Crest of Goneril,Малый герб Гонериль
-0,MSGDATA,Minor Crest of Cichol,Малый герб Кихола
+0,MSGDATA,Minor Crest of Ernest,Малый Герб Эрнеста
+0,MSGDATA,Minor Crest of Macuil,Малый Герб Макуила
+0,MSGDATA,Minor Crest of Seiros,Малый Герб Сейрос
+0,MSGDATA,Minor Crest of Dominic,Малый Герб Доминика
+0,MSGDATA,Minor Crest of Fraldarius,Малый Герб Фральдариуса
+0,MSGDATA,Minor Crest of Noa,Малый Герб Ноа
+0,MSGDATA,Minor Crest of Cethleann,Малый Герб Кетеленн
+0,MSGDATA,Minor Crest of Daphnel,Малый Герб Дафнеля
+0,MSGDATA,Minor Crest of Blaiddyd,Малый Герб Бладуд
+0,MSGDATA,Minor Crest of Gloucester,Малый Герб Глостера
+0,MSGDATA,Minor Crest of Goneril,Малый Герб Гонериля
+0,MSGDATA,Minor Crest of Cichol,Малый Герб Кихола
 0,MSGDATA,Minor Crest of the Oban,Малый Герб Обена
-0,MSGDATA,Minor Crest of Gautier,Малый герб Готье
-0,MSGDATA,Minor Crest of Indech,Малый герб Индеха
-0,MSGDATA,Minor Crest of the Beast,Малый герб Зверя
-0,MSGDATA,Minor Crest of Charon,Малый герб Харона
-0,MSGDATA,Minor Crest of Timotheos,Малый герб Тимофеоса
-0,MSGDATA,Minor Crest of Riegan,Малый герб Ригана
-0,MSGDATA,Minor Crest of Chevalier,Малый герб Шевалье
-0,MSGDATA,Minor Crest of Lamine,Малый герб Ламин
-0,MSGDATA,Minor Crest of Flames,Малый герб Пламени
+0,MSGDATA,Minor Crest of Gautier,Малый Герб Готье
+0,MSGDATA,Minor Crest of Indech,Малый Герб Индеха
+0,MSGDATA,Minor Crest of the Beast,Малый Герб Зверя
+0,MSGDATA,Minor Crest of Charon,Малый Герб Харона
+0,MSGDATA,Minor Crest of Timotheos,Малый Герб Тимофея
+0,MSGDATA,Minor Crest of Riegan,Малый Герб Ригана
+0,MSGDATA,Minor Crest of Chevalier,Малый Герб Шевалье
+0,MSGDATA,Minor Crest of Lamine,Малый Герб Ламины
+0,MSGDATA,Minor Crest of Flames,Малый Герб Пламени
 0,MSGDATA,Agarthan Crest,Агартанская Герб
 0,MSGDATA,Crest of the Forge,Герб Кузни
 0,MSGDATA,Mystery Crest,Загадочный Герб
@@ -21448,21 +21448,21 @@ Sometimes raises Mt when using combat arts.","Святая Сейрос носи
 Мощь при использовании боевых навыков."
 0,MSGDATA,"House Dominic's Minor Crest, inherited from
 Dominic of the 10 Elites. Occasionally conserves
-uses of attack magic.","Малый герб, унаследованный от Доминика из
+uses of attack magic.","Малый Герб, унаследованный от Доминика из
 10 Героев. Иногда сохраняет заряд
 атакующей магии."
 0,MSGDATA,"House Fraldarius's Minor Crest, inherited from
 Fraldarius of the 10 Elites. Occasionally raises
-Mt when using a weapon.","Малый герб дома Фралдарий, унаследованная от
-Фралдария из 10 Героев. Иногда повышает
+Mt when using a weapon.","Малый Герб дома Фральдариус, унаследованный 
+от Фральдариуса из 10 Героев. Иногда повышает
 Мощь при атаках оружием."
 0,MSGDATA,"A minor Crest long lost to history. Occasionally
-does not consume a use during magic attacks.","Малый герб, давно потерянная для истории. Иногда
-сохраняет использования атакующей магии."
+does not consume a use during magic attacks.","Малый Герб, давно потерянный для истории. 
+Иногда сохраняет использования атакующей магии."
 0,MSGDATA,"They say Saint Cethleann bore this Minor Crest.
 A symbol of kindness and mastery of light.
-Sometimes raises Mt when using recovery magic.","Святая Кетеленн носила этот малый Герб,
-символ доброты и света. Иногда усиливает
+Sometimes raises Mt when using recovery magic.","Этот малый Герб был дарован св. Кетеленн.
+Символ доброты и света. Иногда усиливает
 исцеляющую магию."
 0,MSGDATA,"House Daphnel and House Galatea's Minor
 Crest, inherited from Daphnel of the 10 Elites.
@@ -21476,19 +21476,19 @@ Atk and weapon uses for combat arts.","Герб королевской семь�
 прочности оружия."
 0,MSGDATA,"House Gloucester's Minor Crest, inherited from
 Gloucester of the 10 Elites. Occasionally raises
-Mt during magic attacks.","Малый герб, унаследованный от Глостера из
+Mt during magic attacks.","Малый Герб, унаследованный от Глостера из
 10 Героев. Иногда увеличивает Мощь 
 магических атак."
 0,MSGDATA,"House Goneril's Minor Crest, inherited from
 Goneril of the 10 Elites. Allows combat arts to
-sometimes prevent enemy counterattacks.","Малый герб, унаследованный от Гонериль из
+sometimes prevent enemy counterattacks.","Малый Герб, унаследованный от Гонериля из
 10 Героев. Боевые навыки иногда
 блокируют контратаки."
 0,MSGDATA,"They say Saint Cichol bore this Minor Crest.
 A symbol of strength and the land. Allows combat
-arts to sometimes prevent enemy counterattacks.","Легенда гласит, что святой Кихол носил этот
-малый Герб. Символ силы и земли. Иногда
-позволяет блокировать контратаку врага."
+arts to sometimes prevent enemy counterattacks.","Этот малый Герб был дарован св. Кихолу. 
+Символ силы и земли. Иногда позволяет 
+боевым навыкам блокировать контратаку врага."
 0,MSGDATA,"A minor Crest long lost to history. Occasionally
 prevents enemy counterattacks when using
 a weapon.","Давно забытый малый Герб. Иногда позволяет не 
@@ -21500,25 +21500,25 @@ when using combat arts.","Малый герб, унаследованный от
 при  использовании боевых навыков."
 0,MSGDATA,"They say Saint Indech bore this Minor Crest.
 A symbol of wisdom and water. Occasionally
-allows weapon attacks to strike twice.","Легенда гласит, что святой Индех носил этот
-малый Герб. Символ мудрости и воды. Иногда
-позволяет атаковать дважды."
+allows weapon attacks to strike twice.","Этот малый Герб был дарован св. Индеху. 
+Символ мудрости и воды. Иногда позволяет 
+атаковать дважды при атаках оружием."
 0,MSGDATA,"Minor Crest of a hero whose identity was lost
 to history. Promises contempt for those who bear
-it. Occasionally raises Mt when using a weapon.","Малый герб Героя, чья личность была забыта. Того, 
-кто её носит, ждёт презрение. Иногда повышает
+it. Occasionally raises Mt when using a weapon.","Малый Герб забытого Героя. Того, кому он
+дарован, ждёт презрение. Иногда повышает
 Мощь при атаках оружием."
 0,MSGDATA,"House Charon's Minor Crest, inherited from
 Charon of the 10 Elites. Sometimes raises Mt
-when using combat arts.","Малый герб, унаследованный от Харона из
+when using combat arts.","Малый Герб, унаследованный от Харона из
 10 Героев. Часто повышает Мощь при
 использовании боевых навыков."
 0,MSGDATA,"A minor Crest long lost to history. Occasionally
-does not consume a use for recovery magic.","Давно забытый малый Герб. Иногда позволяет не
-тратить использования лечебной магии."
+does not consume a use for recovery magic.","Давно забытый малый Герб. Иногда позволяет 
+не тратить использования лечебной магии."
 0,MSGDATA,"A Minor Crest inherited from Riegan of the
 10 Elites. Sometimes restores HP equal to 30%
-of damage dealt when using combat arts.","Малый герб, унаследованный от Ригана из
+of damage dealt when using combat arts.","Малый Герб, унаследованный от Ригана из
 10 Героев. Иногда боевые навыки исцеляют
 ОЗ в количестве 30% от нанесённого урона."
 0,MSGDATA,"A minor Crest long lost to history. Sometimes
@@ -21528,7 +21528,7 @@ using Combat Arts.","Давно забытый малый Герб. Иногда
 30% от нанесённого урона."
 0,MSGDATA,"A Minor Crest inherited from Lamine of the
 10 Elites. Occasionally conserves uses of
-recovery magic.","Малый герб, унаследованный от Ламин из
+recovery magic.","Малый герб, унаследованный от Ламины из
 10 Героев. Иногда сохраняет заряд
 исцеляющей магии."
 0,MSGDATA,"The minor Crest of the goddess. Occasionally
@@ -69067,205 +69067,189 @@ would blaspheme so heinously.","Вам не нужно беспокоиться 
 your guard.","Если ничего не случится — тем лучше. Однако
 я прошу вас сохранять бдительность. Свободны."
 11392,SUPPORT,"Our mission this month is to patrol and set up
-defenses to stop the assassination plot.","В этом месяце наша задача - патрулировать и установить
-оборону для предотвращения заговора."
+defenses to stop the assassination plot.","Нести караул, чтобы предотвратить покушение — 
+такова наша задача на эту луну."
 11392,SUPPORT,"I wonder if an assassination attempt is truly the goal
-of our enemy...","Интересно, действительно ли цель нашего врага -
-это покушение?.."
+of our enemy...","Ха-ха... Только вот... Действительно ли цель
+нашего врага — убийство архиепископа?"
 11392,SUPPORT,What do you mean?,Что это значит?
 11392,SUPPORT,It's a distraction.,Это отвлекающий манёвр.
-11392,SUPPORT,You must sense that something's off about all of this.,"Вы должны почувстовать, что что-то здесь не так."
+11392,SUPPORT,You must sense that something's off about all of this.,"О, так у вас ничего не вызвало подозрения?"
 11392,SUPPORT,"Yes, I think so too.","Да, я тоже так думаю."
 11392,SUPPORT,"A barely concealed secret message, trying to distract
 us from whatever's really going on. Sloppy, to say
-the least.","Едва замаскированное послание — попытка отвлечь
-нас от настоящих событий. Как минимум небрежно."
+the least.","Тайное письмо было спрятано настолько
+небрежно, чтобы мы наверняка его нашли."
 11392,SUPPORT,"And while everyone is out searching for a phantom
 assassin, they'll be free to accomplish their true goal
-with ease.","И пока все будут искать мнимого убийцу, заговорщики
-будут спокойно следовать к своей цели. И спокойно её
-достигнут."
+with ease.","И если этим нас хотели отвлечь, то следует 
+предположить, что истинная цель противника 
+заключается в чём-то другом."
 11392,SUPPORT,"The monastery houses many valuable weapons.
-Perhaps that is their aim?","В монастыре хранится очень много ценного оружия.
-Может быть это их цель?"
+Perhaps that is their aim?","Во владении Церкви Сейрос много ценного оружия.
+Чем не цель?"
 11392,SUPPORT,"I hear the monastery has a treasure vault too.
 Seems like the sort of place a foe would like
-some alone time in.","Я слышала, что в монастыре есть и сокровищница.
-Похоже, в таком-то месте враг предпочёл бы
-находиться один."
+some alone time in.","Я слышала, что в монастыре есть сокровищница. 
+Думаю, это первое место, куда захотят забраться."
 11392,SUPPORT,"Garreg Mach is immense, and not just above ground
 but below as well. Perhaps their aim lies beneath
-the monastery...","Гаррег Мах огромен. И под землёй тоже.
-Возможно, их цель лежит под монастырём..."
+the monastery...","Гаррег Мах огромен. Не только на земле,
+но и под землёй. Может быть, их цель там?"
 11392,SUPPORT,"It seems to me that we should search the monastery
-for a clue as to what the enemy might be after.","И мне кажется, что ключ, который поможет
-открыть нам замыслы врага, нужно искать
-в монастыре."
+for a clue as to what the enemy might be after.","Не провести ли нам эту луну в разведке того, 
+что именно может быть истинной целью врага?"
 11392,SUPPORT,"Of course, we must never underestimate the need
-for preparedness, in case a battle should ensue.","Конечно, на случай битвы, мы должны быть готовы.
-И в этом есть необходимость."
-11392,SUPPORT,"A secret meeting, Professor?","Тайное совещание, профессор?"
-11392,SUPPORT,"Oh, we haven't been introduced. I am Shamir.","О, мы не представились. Меня зовут Шамир."
+for preparedness, in case a battle should ensue.","Конечно, нельзя терять бдительность — на случай, 
+если мы столкнёмся с ним лицом к лицу."
+11392,SUPPORT,"A secret meeting, Professor?","Встали в кружок и строите козни, учитель?"
+11392,SUPPORT,"Oh, we haven't been introduced. I am Shamir.","Ох, я не представилась. Меня зовут Шамир."
 11392,SUPPORT,"Shamir is one of the Knights of Seiros. And this
-young man is—","Шамир - одна из Рыцарей Сейрос. А этот молодой
-человек..."
+young man is—","Леди Шамир — одна из Рыцарей Сейрос.
+А этот мальчик..."
 11392,SUPPORT,"I work for Lady Rhea! And I'm Shamir's apprentice!
-Oh, the name's Cyril.","Я служу леди Рее! И я ученик Шамир.
-Ой, меня зовут Кирилл."
-11392,SUPPORT,You work for Rhea?,Ты служишь Рее?
-11392,SUPPORT,Shamir's apprentice?,Ученик Шамир?
-11392,SUPPORT,Yep. I help Lady Rhea with all kinds of stuff.,Да. Я помогаю леди Рее со всяким-разным.
+Oh, the name's Cyril.",Я Кирилл — служка при леди Рее и ученик Шамир.
+11392,SUPPORT,You work for Rhea?,Служка?
+11392,SUPPORT,Shamir's apprentice?,Ученик?
+11392,SUPPORT,Yep. I help Lady Rhea with all kinds of stuff.,Я прислуживаю по личным поручениям леди Реи.
 11392,SUPPORT,"Yep. She's teaching me about the bow and the sword
-and all kinds of stuff.","Да. Она учит мне как стрелять из лука, управляться с мечом
-и всякое такое."
+and all kinds of stuff.",Я беру уроки по стрельбе из лука и владению мечом.
 11392,SUPPORT,"I've gotta protect Lady Rhea, so that's why I've gotta
-learn all I can from Shamir.","Я должен защищать леди Рею, поэтому хочу
-научиться всему у Шамир."
+learn all I can from Shamir.","Я тоже хочу защищать леди Рею... 
+поэтому пошёл в ученики к Шамир."
 11392,SUPPORT,"Cyril adores Rhea. That aside, if you need
-anything, ask.","Кирилл её обожает. Ну, если вам что-то будет
-нужно, обращайтесь."
+anything, ask.","Кирилл очень любит Рею.
+Что же, перейдём к делам."
 11393,SUPPORT,"So, our task for this moon is to patrol and
 guard the monastery, to help put a stop to
-that assassination plot.","Итак, наша задача на эту луну - патрулировать и защищать
-монастырь, для того, чтобы предотвратить осуществление
-заговора."
+that assassination plot.","Нести караул в монастыре, чтобы предотвратить 
+покушение — вот наша задача на эту луну."
 11393,SUPPORT,"The knights will certainly have their hands full
 protecting Lady Rhea. And perhaps our enemy
-is counting on that...","Рыцари будут очень заняты, защищая леди Рею.
-И, возможно, именно на это наш
-враг и рассчитывает..."
+is counting on that...","Рыцари будут заняты охраной лично леди Реи, 
+только вот не этого ли добивается враг..."
 11393,SUPPORT,What do you mean?,Что это значит?
 11393,SUPPORT,I agree.,Это отвлекающий манёвр.
 11393,SUPPORT,"Your Highness. I am curious as to what you mean
-by that.","Ваше Величество. Мне интересно, что
-вы имеете в виду."
-11393,SUPPORT,"Please, elaborate.","Прошу, объясните."
+by that.","Ваше Высочество. Пожалуйста, объясните
+и мне тоже, что вы имеете в виду."
+11393,SUPPORT,"Please, elaborate.","Прошу, объясните, что вы имеете в виду?"
 11393,SUPPORT,"Why would Lord Lonato be carrying around a secret
-note with an assassination plot written on it?","Зачем лорду Лонато держать при себе секретную
-записку с заговором?"
+note with an assassination plot written on it?","Лорд Лонато нарочно держал тайное письмо с планом
+покушения при себе, не удосужившись тем, чтобы его 
+уничтожить."
 11393,SUPPORT,"Isn't it possible he hoped to monopolize everyone's
 attention with this alleged plot...in order to distract
-from his true aim?","Есть ли вероятность того, что таким образом он пытался
-приковать к этому заговору внимание... Чтобы отвлечь нас
-от истинной цели?"
+from his true aim?","Возможно ли, что этим планом нам пытаются отвести 
+глаза, а истинный замысел противника в чём-то другом?"
 11393,SUPPORT,"Maybe they're after the treasure vault. There's also
 lots of valuable stuff in the library and Professor
-Hanneman's quarters!","Может быть им нужны сокровища. А ещё в комнатах
-и библиотеке профессора Ханнемана есть очень
-много ценных вещей!"
+Hanneman's quarters!","Что тут есть ценного... Сокровищница! А ещё 
+библиотека, а ещё комната учителя Ханнемана..."
 11393,SUPPORT,"True. The monastery undoubtedly houses many
-weapons that rival even the Heroes' Relics.","Справедливо. Да, в монастыре так же находится очень
-много оружия, которое может соперничать даже
-с реликвиями Героев."
+weapons that rival even the Heroes' Relics.","В монастыре хранится оружие, сравнимое
+с Реликвиями Героев."
 11393,SUPPORT,"Whatever their aim, we can't allow any harm to
 come to the ladies of the monastery. I mean, what
-would I do with my spare time?","Что бы они ни задумали — дам монастыря обижать
-нельзя. А то чем мне тогда заниматься
-в свободное время?"
+would I do with my spare time?","Ну, что бы они ни задумали — главное, уберечь
+девушек монастыря."
 11393,SUPPORT,"You mean to say we should search the monastery.
-Try to find what the enemy is truly after.","Вы хотите сказать, что мы должны обыскать монастырь.
-И попытаться найти то, за чем гонится враг."
+Try to find what the enemy is truly after.","Стало быть, нам следует осмотреть монастырь
+и найти то, что нужно противнику."
 11393,SUPPORT,"Yes. And we should be prepared to fight them
 as well, should it come to that. I wouldn't mind
-getting in some training, just in case.","Да, и мы должны быть готовы вступить в бой, если будет
-необходимость.
-Ещё бы я не отказался и от тренировок. На всякий случай."
-11393,SUPPORT,"A secret meeting, Professor?","Тайное совещание, профессор?"
-11393,SUPPORT,"Oh, we haven't been introduced. I am Shamir.","О, мы не представились. Меня зовут Шамир."
+getting in some training, just in case.","Именно. Также нам следует налегать на 
+тренировки — мы должны быть готовы 
+вступить в бой."
+11393,SUPPORT,"A secret meeting, Professor?","Встали в кружок и строите козни, учитель?"
+11393,SUPPORT,"Oh, we haven't been introduced. I am Shamir.","Ох, я не представилась. Меня зовут Шамир."
 11393,SUPPORT,"Shamir is one of the Knights of Seiros. And this
-young man here is—","Шамир - один из Рыцарей Сейрос. А этот молодой
-человек..."
+young man here is—","Шамир — одна из Рыцарей Сейрос.
+А этот мальчик..."
 11393,SUPPORT,"I work for Lady Rhea! And I'm Shamir's apprentice!
-Oh, the name's Cyril.","Я служу леди Рее! И я ученик Шамир.
-Ой, меня зовут Кирилл."
-11393,SUPPORT,You work for Rhea?,Ты служишь Рее?
-11393,SUPPORT,Shamir's apprentice?,Ученик Шамир?
-11393,SUPPORT,Yep. I help Lady Rhea with all kinds of stuff.,Да. Я помогаю леди Рее со всяким-разным.
+Oh, the name's Cyril.",Я Кирилл — служка при леди Рее и ученик Шамир.
+11393,SUPPORT,You work for Rhea?,Служка?
+11393,SUPPORT,Shamir's apprentice?,Ученик?
+11393,SUPPORT,Yep. I help Lady Rhea with all kinds of stuff.,Я прислуживаю по личным поручениям леди Реи.
 11393,SUPPORT,"Yep. She's teaching me about the bow and the sword
-and all kinds of stuff.","Да. Она учит мне как стрелять из лука, управляться с мечом
-и всякое такое."
+and all kinds of stuff.",Я беру уроки по стрельбе из лука и владению мечом.
 11393,SUPPORT,"I've gotta protect Lady Rhea, so that's why I've gotta
-learn all I can from Shamir.","Я должен защищать леди Рею, поэтому хочу
-научиться всему у Шамир."
+learn all I can from Shamir.","Я тоже хочу защищать леди Рею... 
+поэтому пошёл в ученики к Шамир."
 11393,SUPPORT,"Cyril adores Rhea. That aside, if you need
-anything, ask.","Кирилл её обожает. Ну, если вам что-то будет
-нужно, обращайтесь."
+anything, ask.","Кирилл очень любит Рею.
+Что же, перейдём к делам."
 11394,SUPPORT,"OK... So our task this moon is to patrol and guard
 the monastery in support of the knights, who are
-busy trying to stop an assassination plot.","Итак... Наше задание в этом месяце - помочь рыцарям
-патрулировать и защищать монастырь. Потому что они
-заняты тем, что пытаются предотвратить покушение."
+busy trying to stop an assassination plot.","Итак, задание на эту луну: нести охрану
+в монастыре, замещая рыцарей, которые 
+будут заняты предотвращением покушения."
 11394,SUPPORT,"Here's the thing. I don't think the bad guys are
-really trying to assassinate the archbishop.","В том-то и дело. Не думаю, что плохиши и в самом деле
-попытаются убить архиепископа."
+really trying to assassinate the archbishop.","Но у меня есть мысль. Я не думаю, что истинная 
+цель противника — убийство архиепископа."
 11394,SUPPORT,What do you mean?,Что это значит?
 11394,SUPPORT,It's a distraction.,Это отвлекающий манёвр.
 11394,SUPPORT,"Come on, Teach. Don't you think that ""secret"" note
 Lord Lonato was carrying around was just a little
-too obvious?","Да ладно вам, препод. Вы ж не думаете, что ""секретная"" записка,
-которую лорд Лонато держал при себе, слишком уж бросалась
-в глаза?"
+too obvious?","Учитель, не показалось ли вам тайное письмо, найденное 
+у лорда Лонато, слишком уж подозрительным?"
 11394,SUPPORT,"Precisely. That ""secret"" note with the assassination
-plot on it... There's just no way that was real.","Именно. ""Секретная"" записка с планом покушения...
-Он не может быть настоящим."
+plot on it... There's just no way that was real.","Именно. Тайное письмо с планом покушения...
+Я не верю, что оно настоящее."
 11394,SUPPORT,"People don't just carry around secret notes.
-Someone wanted us to find it.","Обычно секретные записки с собой не носят.
-Кто-то хотел, чтобы мы нашли её."
+Someone wanted us to find it.","Настолько важные секретные документы 
+обыкновенно с собой не носят. Кто-то
+нарочно сделал так, чтобы письмо нашли."
 11394,SUPPORT,"You really think the assassination plot is just
-a distraction?","Вы в самом деле думаете, что заговор - всего лишь
-отвлекающий манёвр?"
+a distraction?","Для того, чтобы отвлечь наше внимание
+на план покушения?.."
 11394,SUPPORT,"Oh, yeah. That makes complete sense. But then...
-what are they really after?","О, да. Это имеет смысл. Но тогда...
-что же им нужно?"
+what are they really after?","Понятно. Это вполне возможно.
+Но что же им тогда нужно на самом деле?"
 11394,SUPPORT,"If I knew that, I wouldn't be so worried. Let's see...
 It probably involves somewhere that will be empty
-during the Rite of Rebirth, yeah?","Если бы я это знал, то можно было и не волноваться. Посмотрим...
-Может это связано с тем, что во время Обряда Перерождения
-здесь никого не будет, м?"
+during the Rite of Rebirth, yeah?","Если бы я это знал, и проблемы бы не было — 
+скорее всего, стоит присмотреться к местам, где 
+будет недостаточно охраны из-за обряда, так?"
 11394,SUPPORT,"Since the ceremony is at the Goddess Tower,
 it follows that everywhere else at the academy
-will be severely understaffed.","Так как церемония будет проводиться в башне Богини, то
-это значит что на территории акабемии не будет
-ни души."
+will be severely understaffed.","Я думаю, охраны будет недостаточно везде, кроме
+Башни Богини, где будет проводиться обряд."
 11394,SUPPORT,"Do you think they're after the church's donation
 money? I hear noble families tend to donate
-quite generously.","Как думаете, может им нужны пожертвования для церкви?
-Я слышал, что многие знатные семьи делают весьма
-щедрые пожертвования."
+quite generously.","Может, они прицелились на пожертвования
+от знати, которые накопила Церковь?"
 11394,SUPPORT,"My bet's on the dining hall. It's a treasure trove
 of delicious food. Makes me angry just thinking
-about them getting their grubby hands on it!","А я ставлю на столовку. Это же целое хранилище всякой вкуснятины.
-Ух, как я злюсь от мысли, что все эти вкусности
-попадут в их грязные ручонки!"
+about them getting their grubby hands on it!","Я думаю на столовую. Там же целая
+сокровищница вкуснятины!"
 11394,SUPPORT,"Let's split up and look around! I'll keep an eye on
-the reception hall.","Давайте разделимся и осмотрим помещения!
-А я буду следить за приёмной."
+the reception hall.","Давайте разделимся и всё осмотрим!
+А я буду упорядочивать сведения,
+которые вы соберёте, в зале встреч."
 11394,SUPPORT,"You should get in some training if you have the time,
-Hilda. There's a good chance we'll have to fight.","Хильда, тебе стоит потренироваться, когда у тебя будет время.
-Есть шанс, что нам придётся драться."
+Hilda. There's a good chance we'll have to fight.","Хильда, тебе бы потренироваться в свободное
+время. Есть шанс, что нам придётся сражаться."
 11394,SUPPORT,"Uh! Well, I'm not the only one who needs to train
-here! It's not right to single me out like that.","Ха! Вообще-то, не только мне нужно тренироваться!
-Нечестно вот так вот выделять меня из толпы."
-11394,SUPPORT,"A secret meeting, Professor?","Тайное совещание, профессор?"
-11394,SUPPORT,"Oh, we haven't been introduced. I am Shamir.","О, мы не представились. Меня зовут Шамир."
+here! It's not right to single me out like that.",Тогда всем надо тренироваться. Чего сразу я?
+11394,SUPPORT,"A secret meeting, Professor?","Встали в кружок и строите козни, учитель?"
+11394,SUPPORT,"Oh, we haven't been introduced. I am Shamir.","Ох, я не представилась. Меня зовут Шамир."
 11394,SUPPORT,"Shamir is one of the Knights of Seiros.
-And that little go-getter there is—","Шамир - одна из Рыцарей Сейрос. А этот молодой
-человек..."
+And that little go-getter there is—","Шамир — одна из Рыцарей Сейрос.
+А этот трудолюбивый мальчонка..."
 11394,SUPPORT,"I work for Lady Rhea! And I'm Shamir's apprentice!
-Oh, the name's Cyril.","Я служу леди Рее! И я ученик Шамир.
-Ой, меня зовут Кирилл."
-11394,SUPPORT,You work for Rhea?,Ты служишь Рее?
-11394,SUPPORT,Shamir's apprentice?,Ученик Шамир?
-11394,SUPPORT,Yep. I help Lady Rhea with all kinds of stuff.,Да. Я помогаю леди Рее со всяким-разным.
+Oh, the name's Cyril.",Я Кирилл — служка при леди Рее и ученик Шамир.
+11394,SUPPORT,You work for Rhea?,Служка?
+11394,SUPPORT,Shamir's apprentice?,Ученик?
+11394,SUPPORT,Yep. I help Lady Rhea with all kinds of stuff.,Я прислуживаю по личным поручениям леди Реи.
 11394,SUPPORT,"Yep. She's teaching me about the bow and the sword
-and all kinds of stuff.","Да. Она учит мне как стрелять из лука, управляться с мечом
-и всякое такое."
+and all kinds of stuff.",Я беру уроки по стрельбе из лука и владению мечом.
 11394,SUPPORT,"I've gotta protect Lady Rhea, so that's why I've gotta
-learn all I can from Shamir.","Я должен защищать леди Рею, поэтому хочу
-научиться всему у Шамир."
+learn all I can from Shamir.","Я тоже хочу защищать леди Рею... 
+поэтому пошёл в ученики к Шамир."
 11394,SUPPORT,"Cyril adores Rhea. That aside, if you need
-anything, ask.","Кирилл её обожает. Ну, если вам что-то будет
-нужно, обращайтесь."
+anything, ask.","Кирилл очень любит Рею.
+Что же, перейдём к делам."
 11395,SUPPORT,"The Goddess's Rite of Rebirth is about to begin.
 Are we going to move forward with our plan?","Обряд возрождения Богини вот-вот начнётся.
 Мы собираемся придерживаться нашего плана?"
@@ -100293,111 +100277,109 @@ your wish.","Кто? Я? Ой, ничего особенного. Давайте
 into you.","Профессор? Мне пора бежать, но... Я очень рада, что
 мы сегодня встретились."
 11809,SUPPORT,"Hey, Professor! What are you doing, daydreaming in
-a place like this?","Приветствую, Профессор! Что Вы тут, в этом
-месте делаете? Предаётесь мечтаниям?"
+a place like this?","У~чи~тель, а вы чего тут в облаках витаете?"
 11809,SUPPORT,"It's lucky. As spacey as you are, you're always reliable
-in a pinch.","Какая удача. Вы хоть и чудны, но, по крайней
-мере, надёжны."
-11809,SUPPORT,I wasn't daydreaming.,Дело не в мечтаниях.
-11809,SUPPORT,You were daydreaming too.,Ты тоже предавалась мечтаниям.
-11809,SUPPORT,Sure. Then what were you thinking about?,Ага. Тогда о чем же Вы думали? 
-11809,SUPPORT,Ha! Not as much as you!,Ха! Вас в этом не перегнать!
+in a pinch.","Правда, вы хоть и вечно выглядите $EK00рассеянным$EL00рассеянной$EM00,
+но в случае чего на вас всегда можно положиться."
+11809,SUPPORT,I wasn't daydreaming.,И вовсе я не $EK00рассеянный$EL00рассеянная$EM00.
+11809,SUPPORT,You were daydreaming too.,Ты тоже всё в облаках витаешь.
+11809,SUPPORT,Sure. Then what were you thinking about?,Да ну? Так о чём вы так крепко задумались?
+11809,SUPPORT,Ha! Not as much as you!,"Ну да, наверное, но ведь не до такой 
+степени, как вы?"
 11809,SUPPORT,"It's hard to tell what's going on in that skull
-of yours.","Сложно понять, что происходит в вашей
-голове."
-11809,SUPPORT,Your expression is always blank. Come on... Smile!,"На вашем лице никогда нет эмоций.
-Ну же... Улыбнитесь!"
-11809,SUPPORT,I was just playing around! Don't get mad.,Я просто пошутила! Сердиться не надо.
+of yours.","Сложно понять, что происходит в вашей голове."
+11809,SUPPORT,Your expression is always blank. Come on... Smile!,"У вас такое скудное на выражения лицо.
+Ну же, улыбнитесь! Сейчас защекочу!"
+11809,SUPPORT,I was just playing around! Don't get mad.,"Хи-хи, шучу, шучу. Не сердитесь!"
 11809,SUPPORT,"By the way, in the next battle, may I focus on
-logistical support...","Кстати, в следующем бою можно
-сосредоточиться на тыловой поддержке..."
+logistical support...","Кстати, вы не могли бы в следующем бою
+назначить меня на тыловую поддержку?"
 11809,SUPPORT,"...off the battlefield? There's no use having a
-weakling like me in the middle of the action.","...вне поля боя? Посреди сражений
-бессмысленно держать такую слабачку,
-как я."
-11809,SUPPORT,And it would bring down morale if I were killed.,"А если меня убьют, это подорвёт боевой дух."
+weakling like me in the middle of the action.","Всё равно бессмысленно выпускать такую
+слабачку, как я, прямо на поле боя."
+11809,SUPPORT,And it would bring down morale if I were killed.,"А если меня вдруг убьют, боюсь, это подорвёт
+боевой дух."
 11809,SUPPORT,You're not a weakling.,Ты не слабачка.
-11809,SUPPORT,I want you in the action.,Ты мне нужна на поле боя.
+11809,SUPPORT,I want you in the action.,"Я хочу, чтобы ты тоже активно действовала."
 11809,SUPPORT,"Have you even seen me, Professor? Look at these
-noodly little arms!","Профессор, Вы меня вообще видите?
-Посмотрите на эти тонюсенькие маленькие
-ручонки!"
+noodly little arms!","Э-э... Вы меня вообще видели? Чего вы ждёте
+от моих тонюсеньких ручонок?"
 11809,SUPPORT,"I should be cheering everyone on from the sidelines.
 It'll certainly improve the boys' morale, don't
-you think?","Я должна подбадривать всех со стороны.
-Это, несомненно, поднимет моральный дух
-парней, Вы разве не согласны?"
-11809,SUPPORT,Why aren't you taking this seriously?,Почему ты не воспринимаешь это всерьёз?
+you think?","Моё место — подбадривать всех в тылу!
+И у парней сразу возрастёт боевой дух!
+Правильно?"
+11809,SUPPORT,Why aren't you taking this seriously?,Почему ты не хочешь стараться?
 11809,SUPPORT,Why don't you want to fight?,Почему ты не хочешь сражаться?
-11809,SUPPORT,"Because even if I did, I would still be a weakling.","Потому что даже если я соглашусь с Вами, я
-все равно останусь слабачкой."
-11809,SUPPORT,"Because even if I do, I won't be of any help.","Потому что даже если я бы сражалась,
-от меня не было бы толку."
+11809,SUPPORT,"Because even if I did, I would still be a weakling.","Потому что старайся не старайся, 
+а я всё равно слабачка."
+11809,SUPPORT,"Because even if I do, I won't be of any help.","Потому что от меня всё равно никакого
+толку, даже если я буду сражаться."
 11809,SUPPORT,"My big brother is the type of person who's supposed
-to be on the battlefield.","Вот мой старший брат из тех, кому есть место
-на поле боя."
-11809,SUPPORT,"For me, it's just a waste of energy. It's pointless.","А я только потрачу силы. Не вижу в этом
-смысла."
+to be on the battlefield.","Рядом со мной всегда был кто-то до неприличия 
+сильный... Ну как «кто-то» — мой старший брат."
+11809,SUPPORT,"For me, it's just a waste of energy. It's pointless.","Так что я прекрасно понимаю: мне за ним
+всё равно не угнаться, сколько ни старайся."
 11809,SUPPORT,"Everyone's cut out for something different. The right
-person for the right task, you know?","Все созданы для чего-то разного. Каждому своё,
-понимаете?"
-11809,SUPPORT,"Please, Professor?","Профессор, пожалуйста?"
+person for the right task, you know?","У каждого свои сильные и слабые стороны. 
+Поэтому вам и надо уметь назначать людей
+на «свои» места."
+11809,SUPPORT,"Please, Professor?","Ну, я на вас рассчитываю, у~чи~тель!"
 11809,SUPPORT,"Keep me off the battlefield, and maybe I won't tell
-everyone you were daydreaming!","Не посылайте меня на поля боя, и, может быть,
-я не расскажу всем, что Вы предавались
-мечтаниям!"
+everyone you were daydreaming!","Если прислушаетесь, я никому не разболтаю,
+что вы тут витали в облаках и бездельничали! 
+Хи-хи."
 11810,SUPPORT,"Hey, Professor! There are a lot of hardworking
-people here at the academy, huh?","Ой, профессор! В академии много
-трудолюбивых людей, так ведь?"
+people here at the academy, huh?","Учитель, а в монастыре много
+ответственных людей, так ведь?"
 11810,SUPPORT,"Even Claude! He acts carefree, but secretly he's
-so serious.","Даже Клод! Ведёт он себя как повеса,
-но втайне он весьма серьёзен."
+so serious.","Даже Клод прикидывается повесой,
+а тайком делает всё на совесть."
 11810,SUPPORT,"Everyone focuses on training without even needing
-to be told.",Все тренируются даже без понуждений.
+to be told.","Все сами рвутся на тренировки, никого 
+заставлять не приходится."
 11810,SUPPORT,"Maybe they think, ""I must protect my friends, even if
-I have to risk my neck!""","Может, они думают: ""‎Мне нужно защищать
-своих друзей, даже если мне придётся
-рисковать своей шеей!"""
-11810,SUPPORT,You're not diligent enough.,Ты недостаточно прилежна.
-11810,SUPPORT,You won't protect your friends?,А ты не защитишь друзей?
+I have to risk my neck!""","Наверное, думают: «Если боя не избежать, то я 
+защищу соратников даже ценой своей жизни!»"
+11810,SUPPORT,You're not diligent enough.,Ты слишком беспечная.
+11810,SUPPORT,You won't protect your friends?,А ты не защитишь соратников?
 11810,SUPPORT,"What?! I'm diligent! Everyone else is just...
-excessively diligent.","Что?! Я прилежная! Все остальные просто...
-слишком прилежны."
-11810,SUPPORT,"Of course I'll try to protect them, but...","Несомненно, я постараюсь защитить их, но..."
+excessively diligent.","Неправда. Это все остальные просто
+слишком ответственные, а я нормальная."
+11810,SUPPORT,"Of course I'll try to protect them, but...","Если получится, то защищу, конечно.
+Но вот рисковать жизнью ради них..."
 11810,SUPPORT,"I don't understand why anyone would want to risk
-their life for someone else.","Я не понимаю, зачем кому-то рисковать
-своей жизнью ради кого-то другого."
-11810,SUPPORT,"When you die, no matter how you died, it's over.","Вот ты умер — и всё. И не важно, как, ведь
-всё кончено."
+their life for someone else.","Я вообще не понимаю, зачем рисковать
+в бою собственной жизнью."
+11810,SUPPORT,"When you die, no matter how you died, it's over.","Как бы ты ни умер — всё, это конец. Ты даже
+лиц спасённых соратников больше не увидишь."
 11810,SUPPORT,"To me, it's more important to enjoy life. We only
-live once, after all.","Для меня важнее наслаждаться жизнью.
-В конце концов, мы живём только один раз."
+live once, after all.","Мы живём один раз, так что я считаю,
+что важнее всего наслаждаться жизнью!"
 11810,SUPPORT,"It's a waste to spend all your time working and being
-responsible, right?","И, получается, все твои тренировки и
-обещания ушли в небытие, так?"
-11810,SUPPORT,No.,Нет.
+responsible, right?","Добровольно взваливать на себя трудности —
+это значит прожить жизнь зря! Вы согласны?"
+11810,SUPPORT,No.,Не соглашусь.
 11810,SUPPORT,I'm not sure.,Даже не знаю.
 11810,SUPPORT,"Well, no matter what people may think, I'm going to
-keep being me.","Ну, неважно, что подумают люди, я буду
-продолжать быть собой."
+keep being me.","Ну, что бы обо мне ни думали вы и остальные,
+а я меняться не собираюсь."
 11810,SUPPORT,"So, in our next battle, I'll support everyone from
-the sidelines!","Поэтому в нашей следующей битве я буду
-поддерживать всех со стороны!"
-11810,SUPPORT,"Aw, come on! Please?","Ну-у, да ладно Вам! Пожа-а-алуйста?"
+the sidelines!","Так что решено: я и в следующей битве 
+буду поддерживать всех остальных в тылу!"
+11810,SUPPORT,"Aw, come on! Please?",Только не упрямьтесь. По-жа-луй-ста.
 11810,SUPPORT,"How about I do something for you, as a way of
-saying thanks?","Я могу для Вас что-нибудь сделать в знак
-признательности. Что скажете?"
-11810,SUPPORT,"Oh, I know! I'll let you join me for dinner in the city!","О, точно! Я поужинаю с Вами в городе!"
+saying thanks?","Я в долгу не останусь, разумеется.
+Хм-м, что бы мне для вас сделать?"
+11810,SUPPORT,"Oh, I know! I'll let you join me for dinner in the city!",Ага! Давайте вместе поужинаем в городе?
 11810,SUPPORT,"Everyone would be jealous, you know. They'd all
-love to spend time with me.","Все обзавидуются, не сомневайтесь. Они бы
-сами с удовольствием провели время со
-мной."
+love to spend time with me.","Все обзавидуются, когда увидят вас за ужином
+с Хильдой, которая не до каждого снизойдёт!"
 11810,SUPPORT,"Two pretty ladies strolling around town... I'm sure
-someone will treat us.","Две милые девушки, гуляющие по городу...
-Не сомневайтесь даже, кто-нибудь
-захочет нас пригласить отужинать."
-11810,SUPPORT,"OK, OK! Just think on it.","Ладно, ладно! Просто подумайте пока
-об этом."
+someone will treat us.","Не сомневайтесь: двух красивых девушек,
+гуляющих по улицам, кто-нибудь обязательно
+пригласит отужинать!"
+11810,SUPPORT,"OK, OK! Just think on it.","Ну, вы пока подумайте."
 11811,SUPPORT,"Professor, I asked to be on the sidelines! Why'd you
 put me on the battlefield?","Профессор, я просила место в сторонке!
 Зачем вы послали меня на поле боя?"
@@ -129646,52 +129628,53 @@ you anytime, and I want to know you better
 too, Mercedes.","Ха-ха-ха! Ну, конечно же можно! Я так рада общаться
 с тобой в любое время! Мерси, я тоже хочу узнать тебя
 получше."
-12252,SUPPORT,Yeee-ow!,А-а-а-ай!
-12252,SUPPORT,Ah—I beg your pardon! Are you all right?,Ах! Прошу простить! Ты в порядке?
-12252,SUPPORT,"Yes, I'm fi— Ow! I'm fine! I just twisted my ankle.","Да, всё... Ай! Всё в порядке! Просто лодыжку
-подвернула."
+12252,SUPPORT,Yeee-ow!,А-ах!..
+12252,SUPPORT,Ah—I beg your pardon! Are you all right?,"Ох... Прости. Ты не ушиблась, Мерседес?"
+12252,SUPPORT,"Yes, I'm fi— Ow! I'm fine! I just twisted my ankle.","Нет, всё... ох, больно. Похоже, я слегка
+подвернула лодыжку."
 12252,SUPPORT,"That won't do. Come, take my hand. Let's get you
-to the infirmary.","Так не годится. Вот, хватайся за мою руку. Я доведу
-тебя до лазарета."
-12252,SUPPORT,Are you sure it's OK to be seen helping me?,"Ты уверен, что нормально мне помогать?"
-12252,SUPPORT,Why would it not be?,А почему нет?
+to the infirmary.","Так не годится. Я сопровожу тебя до лазарета.
+Вот, возьми меня под руку."
+12252,SUPPORT,Are you sure it's OK to be seen helping me?,"Ого, а можно?"
+12252,SUPPORT,Why would it not be?,А почему нельзя?..
 12252,SUPPORT,"I thought you only extended your kindness to
-the nobility.","Я думала, ты проявляешь доброту только к творянам."
+the nobility.","Лоренц, ты ведь у нас ласков только
+к аристократкам."
 12252,SUPPORT,"Certainly not! To aid a commoner in need is the
-most noble endeavor of all.","Ну нет! Помочь нуждающемуся простолюдинину –
-самое благородное из всех занятий."
+most noble endeavor of all.","Ты заблуждаешься. Протянуть руку помощи
+нуждающемуся простолюдину — это долг 
+любого знатного человека."
 12252,SUPPORT,"Not only that, but you were injured by my
-carelessness. It is doubly my duty to assist.","Но не только поэтому. Ты пострадала из-за моей
-невнимательности. Помочь – моя двойная обязанность."
-12252,SUPPORT,"In that case, I'll gladly accept your offer.","В таком случае, я с радостью приму твоё предложение."
+carelessness. It is doubly my duty to assist.","К тому же, ты пострадала по моей вине.
+Я тем более обязан помочь."
+12252,SUPPORT,"In that case, I'll gladly accept your offer.","Что же, тогда воспользуюсь твоим предложением."
 12252,SUPPORT,"Good. There does not appear to be any real swelling,
-so you should heal swiftly.","Хорошо. Похоже, сильного отёка нет. Должно будет
-быстро зажить."
-12252,SUPPORT,Thank you so much for escorting me.,"Спасибо, что проводил меня."
+so you should heal swiftly.","Хорошо, соответствующие меры приняты.
+Отёка нет, так что ты быстро встанешь на ноги."
+12252,SUPPORT,Thank you so much for escorting me.,Спасибо тебе.
 12252,SUPPORT,"Walking on it will still be unpleasant. Allow me to
-lend you my shoulder, at least as far as your room.","Наступать на неё будет неприятно. Позволь, я доведу
-тебя хотя бы до комнаты."
-12252,SUPPORT,"If you're still offering to help, then I can't say no!","Я не могу отказать, раз ты предлагаешь помощь!"
-12252,SUPPORT,There you are. Safe and sound. I will take my leave.,"Вот мы и пришли. В целости и сохранности. Мне пора
-идти."
-12252,SUPPORT,"Thank you again, Lorenz.","Ещё раз спасибо, Лоренц."
-12252,SUPPORT,"You know, I think I've learned something about you.","Знаешь, я кое-что узнала о тебе."
-12252,SUPPORT,What is that?,Что это?
+lend you my shoulder, at least as far as your room.","Но скорее всего, тебе будет трудно идти.
+Я сопровожу тебя до комнаты в общежитии.
+Возьмись за моё плечо."
+12252,SUPPORT,"If you're still offering to help, then I can't say no!","Что же, ты сам предложил."
+12252,SUPPORT,There you are. Safe and sound. I will take my leave.,"Вот и твоя комната. Итак, я откланяюсь."
+12252,SUPPORT,"Thank you again, Lorenz.","Хорошо. Спасибо, Лоренц."
+12252,SUPPORT,"You know, I think I've learned something about you.","Знаешь, я кое-что поняла."
+12252,SUPPORT,What is that?,Поняла? Что именно?
 12252,SUPPORT,"In truth, it's not that you only extend your kindness
-to noble women...","По правде говоря, дело не в том, что ты проявляешь
-доброту только к дворянским дамам..."
-12252,SUPPORT,It's that you can't even see us of lower birth.,"Дело в том, что ты не можешь увидеть нас, тех что
-низшего происхождения."
-12252,SUPPORT,Excuse me?,"Что, прости?"
+to noble women...","Дело не в том, что ты ласков только к аристократкам..."
+12252,SUPPORT,It's that you can't even see us of lower birth.,"А в том, что прочих девушек ты и взглядом
+не удостаиваешь."
+12252,SUPPORT,Excuse me?,В каком смысле?
 12252,SUPPORT,"You and I have been together all this time, but never
-once did you look me in the eye.","Всё это время мы находились рядом, но ты никогда
-не смотрел мне в глаза."
-12252,SUPPORT,I—hadn't noticed.,Я... Я и не замечал.
+once did you look me in the eye.","Мы только что провели с тобой столько времени,
+а ты ни разу не посмотрел мне в лицо."
+12252,SUPPORT,I—hadn't noticed.,Вот оно что...
 12252,SUPPORT,"But you will have to excuse any perceived rudeness.
-As the heir to House Gloucester, I have a duty.","Извини меня, если прозвучу грубо. Но как у наследника
-дома Глоустер, у меня есть свой долг."
+As the heir to House Gloucester, I have a duty.","Прошу извинить, но я наследник именитого дома
+Глостер, и у меня есть свои обязанности."
 12252,SUPPORT,I must ask you to forget about me. Farewell.,И я прошу тебя забыть обо мне. Прощай.
-12252,SUPPORT,Forget about him? What could that possibly mean?,Забыть о нём? Что это должно значить?
+12252,SUPPORT,Forget about him? What could that possibly mean?,Ну и ну... Забыть? Что он имел в виду?..
 12253,SUPPORT,"Mercedes, I have to insist that you take up a position
 behind me on the battlefield. ","Мерседес, я настаиваю, чтобы на поле боя ты держалась
 позади меня."
@@ -130012,7 +129995,7 @@ the matter?","Ну и ну, Хильда, какой у тебя встрево�
 вид. Что-то случилось?"
 12258,SUPPORT,"Oh, Mercedes! I was on my way to the greenhouse,
 to water the flowers.","Ой, Мерседес! Да так, мне нужно полить цветы
-в теплице..."
+в оранжерее..."
 12258,SUPPORT,"But I have a meeting with the professor right now,
 so I'll have to be quick.","А ещё меня $EK00вызвал$EL00вызвала$EM00 учитель, так что
 я очень спешу."
@@ -130045,7 +130028,7 @@ doing here?",Ну... Вроде того. Уже скоро полдень.
 12258,SUPPORT,Lunchtime? I hadn't realized how late it was...,"Полдень? Ну и ну, и правда. Я и не заметила."
 12258,SUPPORT,"After watering the flowers, I noticed that the
 greenhouse was in need of some tidying.","Я полила цветы, и решила немного 
-прибраться в теплице..."
+прибраться в оранжерее..."
 12258,SUPPORT,"I must have gotten a bit carried away. It's so pleasant
 working in here!","И стоило только начать, как уборка так легко
 пошла. Я и увлеклась ненароком."
@@ -151925,692 +151908,667 @@ kind creatures.","Ой! Вам нравятся лошади? Мне они то
 нравятся."
 12764,SUPPORT,"I see. I won't bother you, then...",Вот как. Тогда я не буду вам мешать...
 12765,SUPPORT,"Hmm... Might you have come looking for me
-because you were worried about my safety?","Хм-м... Может вы искали меня, потому что
-беспокоитесь о моей безопасности?"
-12765,SUPPORT,I was worried.,Беспокоюсь.
+because you were worried about my safety?","Неужели ты $EK00решил$EL00решила$EM00 меня навестить,
+потому что беспокоишься за мою жизнь?"
+12765,SUPPORT,I was worried.,Я очень волнуюсь за вас.
 12765,SUPPORT,The enemy could have other objectives.,У противника могут быть и другие цели.
 12765,SUPPORT,"I am quite all right. But your concern means
-a great deal.",Я в порядке. Но ваша забота много значит.
+a great deal.","Я в полном порядке. Но я искренне рада
+твоей заботе."
 12765,SUPPORT,"I am aware of the possibility. On the day of
 the ceremony, I am trusting that you will not
-allow your attention to wander or wane.","Я знаю. Надеюсь, что в день церемонии вы
-будете смотреть в оба."
+allow your attention to wander or wane.","Мне известно об этом. Пожалуйста,
+не теряй бдительности в день обряда."
 12765,SUPPORT,"Unbelievable. What a terrifying story. However,
 an assassination attempt on Lady Rhea is doomed
-to fail.","Невероятно. Ужасная история. Однако покушение
+to fail.","Боже, что за ужасная история. Однако покушение
 на леди Рею обречено на провал."
 12765,SUPPORT,"Pardon? You think the goal may be different than
-simple assassination?","Простите? Думаете, что цель – не просто
-убийство?"
+simple assassination?","Что? Вы думаете, цель противника 
+состоит не в этом?.."
 12765,SUPPORT,"Intriguing. I suppose the priceless objects in this
 room could perhaps draw thieves. However,
-there's no one but me who could make use of them...","Интересно. Полагаю, бесценные предметы в этой
-зале могут привлечь воров. Однако, кроме меня
-никто не может ими воспользоваться..."
-12765,SUPPORT,You'd best keep your distance.,Лучше держитесь подальше.
-12765,SUPPORT,"In this nervous state, I might just cut you down.","В таком нервном состоянии я могу запросто
-вас зарезать."
-12765,SUPPORT,Please don't.,"Пожалуйста, не надо."
-12765,SUPPORT,I dare you to try.,"Ну, попробуй."
-12765,SUPPORT,"Oh, come on. I'm only kidding! ","Ох, да ладно. Я же шучу!"
-12765,SUPPORT,Professor. I hope you're well.,"Профессор. Надеюсь, с вами всё хорошо."
+there's no one but me who could make use of them...","В этом кабинете действительно есть ценные
+приборы, но сомневаюсь, что хоть кто-то,
+кроме меня, умеет с ними обращаться."
+12765,SUPPORT,You'd best keep your distance.,Это ты? Лучше держись подальше.
+12765,SUPPORT,"In this nervous state, I might just cut you down.","Я на нервах. Могу ненароком тебя полосануть
+мечом, потом не жалуйся."
+12765,SUPPORT,Please don't.,Так нельзя.
+12765,SUPPORT,I dare you to try.,Я отобью удар.
+12765,SUPPORT,"Oh, come on. I'm only kidding! ","Ха-ха-ха! Да ладно тебе, я же шучу!"
+12765,SUPPORT,Professor. I hope you're well.,"Ох, коллега, доброго вам дня."
 12765,SUPPORT,"As for me, I had a date with a splendid specimen of a
 knight. But now he's suddenly not in the mood to see
-me again.","Что до меня, у меня было свидание с прекрасным
-рыцарем. Но теперь он не в настроении видеть
-меня."
+me again.","У меня тут назначено рандеву с прекрасным
+рыцарем за рюмкой чая, но настроение вокруг 
+такое, что совсем не до романтики."
 12765,SUPPORT,"I blame all these rumors of a deathly figure showing
 up in town. Such an uproar must have, beyond
-reason, drawn his attention away from me.","Я виню слухи о том, что в городе появился убийца.
-Должно быть, такая шумиха отвлекла от меня
-его внимание."
+reason, drawn his attention away from me.","Ходят слухи, что в городе появился некий 
+Мрачный Жнец. Неспокойно сейчас, до дрожи."
 12765,SUPPORT,"I hear you have fought alongside Catherine. I would
-wager that her power exceeded your expectations.","Слышал, вы сражались вместе с Катериной. 
-Держу пари, что вы не ожидали от неё такой
-силы."
+wager that her power exceeded your expectations.","Так вы сражались бок о бок с леди Катериной?
+Её настоящая сила превосходит любые слухи 
+о ней, не так ли?"
 12765,SUPPORT,"Had you the chance to witness her Relic?
-Thunderbrand, glowing red...","А вы смогли увидеть её Реликвию?
-Громовержец, светящийся красным..."
+Thunderbrand, glowing red...","Вы заметили, что её оружие, Громовержец,
+светится красным?"
 12765,SUPPORT,"That glow is a sure sign that her blood contains
-a Crest that harmonizes with that Hero's Relic.","Это сияние — верный признак того, что в её
-крови есть Герб, резонирующая с Геройской
-реликвией."
-12765,SUPPORT,"I've been in town, procuring some supplies for Flayn.","Я был в городе, раздобыл кое-какие припасы
-для Флэн."
-12765,SUPPORT,Did you encounter any danger?,Ты столкнулся с какой-то опасностью?
-12765,SUPPORT,What supplies?,Какие припасы?
+a Crest that harmonizes with that Hero's Relic.","Это сияние — верный знак того, что в её
+крови есть Герб, полностью резонирующий
+с её Реликвией Героя."
+12765,SUPPORT,"I've been in town, procuring some supplies for Flayn.","Я был в городе, купил кое-что для Флэн."
+12765,SUPPORT,Did you encounter any danger?,Вам не грозила опасность?
+12765,SUPPORT,What supplies?,А что именно купили?
 12765,SUPPORT,"No, but do not concern yourself for my safety.
-I am very much stronger than I appear.","Не беспокойтесь обо мне. Я сильнее, чем
-выгляжу."
+I am very much stronger than I appear.","Не волнуйтесь за меня. Может, по мне
+и не скажешь, но я не уступаю в силе
+любому рядовому рыцарю."
 12765,SUPPORT,"Nothing out of the ordinary. Do not trouble yourself
-over it.",Ничего необычного. Не беспокойтесь.
+over it.",Ничего особенного. Не берите в голову.
 12765,SUPPORT,"Professor... I am afraid I have acted a bit childishly
-toward my brother recently...","Профессор... Боюсь, я слишком по-детски
-отношусь к своему брату..."
+toward my brother recently...","Учитель... Я недавно так надоела брату
+своей прихотью."
 12765,SUPPORT,"Given the circumstances, I requested that he
-provide me with some candies...","Учитывая обстоятельства, я попросила его
-достать мне сладостей..."
+provide me with some candies...","В настолько неурочное время я изъявила 
+желание отведать сладкого..."
 12765,SUPPORT,"Silly of me, really. The timing was improper,
-and I regret it very much now.","Правда, это так глупо. Это совсем неподходящее
-время, сейчас я очень жалею об этом."
+and I regret it very much now.","Это было нехорошо с моей стороны,
+вы не находите? Я так сожалею..."
 12765,SUPPORT,"Oh, but more importantly, this place is
-off limits, Professor.","Ой, важно, что это место закрыто для посещений,
-профессор."
+off limits, Professor.","К слову, учитель, сюда нельзя."
 12765,SUPPORT,"It is only open to the public on the day of the
-Goddess's Rite of Rebirth.","Оно открыто для посещений только в день
-обряда Сошествия Богини."
+Goddess's Rite of Rebirth.","Это место будет открыто для посещения
+только в день Обряда Возрождения Богини."
 12765,SUPPORT,"Have you visited the Goddess Tower? It's a sacred
-place, used for rituals and the like.","Вы посещали башню Богини? Это священное
-место для обрядов."
-12765,SUPPORT,"In general, students aren't allowed entry.","В общем, ученикам туда вход воспрещён."
+place, used for rituals and the like.","Вам доводилось бывать в Башне Богини?
+В этом священном месте проводятся
+обряды и другие богослужения."
+12765,SUPPORT,"In general, students aren't allowed entry.","По идее, студентам туда заходить не положено..."
 12765,SUPPORT,"But as you'd expect, that rule just excites their
-curiosity. Some have even tried sneaking in.","Но, как и следовало ожидать, это правило лишь
-будоражит их любопытство. Кто-то даже
-пытался проникнуть внутрь."
+curiosity. Some have even tried sneaking in.","Правда, это только разжигает любопытство. 
+Вот некоторые и пробираются туда украдкой."
 12765,SUPPORT,"Well, at least for this month, that kind of behavior is
-totally unthinkable.","Ну, по крайней мере, в этом месяце такое
-поведение совершенно неуместно."
+totally unthinkable.",Но в эту луну подобного точно не произойдёт.
 12765,SUPPORT,"We have a lot more security, what with the
-Goddess's Rite of Rebirth coming up.","Сейчас у нас намного больше охраны, так как
-приближается Обряд возрождения Богини."
-12765,SUPPORT,You spend too much time roaming the monastery.,"Вы слишком много времени бродите по
-монастырю."
+Goddess's Rite of Rebirth coming up.",По случаю Обряда Возрождения Богини караул удвоен.
+12765,SUPPORT,You spend too much time roaming the monastery.,"Ты каждый день наворачиваешь круги
+по монастырю."
 12765,SUPPORT,"If you're looking for something, try less aimless
-wandering.","Если вы ищите что-то, попробуйте меньше
-бесцельно блуждать."
-12765,SUPPORT,I was thinking about the enemy's objective.,Я думаю о цели нашего врага.
-12765,SUPPORT,I'm not looking for anything.,Я ничего не ищу.
+wandering.","Если пытаешься что-то выведать, 
+действуй осторожнее."
+12765,SUPPORT,I was thinking about the enemy's objective.,Я размышляю о цели противника.
+12765,SUPPORT,I'm not looking for anything.,Ничего я не выведываю.
 12765,SUPPORT,"Do you even know who the enemy is? You can't
-know why without knowing who.","Вы знаете кто наш враг? Вы не можете знать
-причину, не зная врага."
-12765,SUPPORT,Sure.,Разумеется.
+know why without knowing who.","А, о цели. Только кто наш противник?
+Нельзя узнать цель, не зная врага."
+12765,SUPPORT,Sure.,Ну как скажешь.
 12765,SUPPORT,"It's none of my business anyway. I'm just here to
-take care of enemies who get too close.","Ладно, не моё дело. Я здесь только для того,
-чтобы избавиться от врагов, которые добрались
-до нас."
-12765,SUPPORT,"Excuse me, Professor?","Извините, профессор."
+take care of enemies who get too close.","Ладно, это меня не касается. Я устраню
+любого, кто заберётся куда не надо —
+работа такая."
+12765,SUPPORT,"Excuse me, Professor?",Разрешите обратиться?
 12765,SUPPORT,"I just wanted to let you know that Lady Rhea is 
 always real concerned with you. She expects
-great things, I think.","Я хочу, чтобы вы знали, что леди Рея беспокоится
-о вас. Думаю, она много ожидает от вас."
-12765,SUPPORT,"Please don't let her down, OK?","Пожалуйста, не подведите её."
-12765,SUPPORT,Of course not.,Конечно нет.
+great things, I think.",Леди Рея постоянно печётся о вас.
+12765,SUPPORT,"Please don't let her down, OK?","Пожалуйста, и вы её не подводите."
+12765,SUPPORT,Of course not.,Разумеется.
 12765,SUPPORT,We'll see...,Посмотрим...
-12765,SUPPORT,I hope you're not just saying that.,"Надеюсь, это не просто слова."
-12765,SUPPORT,Ya know what? I'm watching you. ,Знаете что? Я за вами слежу.
+12765,SUPPORT,I hope you're not just saying that.,"Надеюсь, это не пустое обещание."
+12765,SUPPORT,Ya know what? I'm watching you. ,"Не хотите отвечать...
+Ну ладно, я буду за вами следить."
 12765,SUPPORT,"What's the matter? You're running all over creation.
 Ah... You don't believe Lady Rhea is the real target,
-do you?","В чём дело? Вы бегаете по всему зданию. Ах...
-Вы же не верите, что леди Рея настоящая цель?"
+do you?","Ты чего носишься туда-сюда с занятым видом?
+Думаешь, настоящая цель — не леди Рея?"
 12765,SUPPORT,"Even so, the knights have their orders. We can't
-abandon our duty to guard Lady Rhea.","Даже если и так, у рыцарей есть приказ. Мы не
-можем отказаться от своего долга охранять
-леди Рею."
+abandon our duty to guard Lady Rhea.","Даже если и так, рыцари связаны приказом
+по рукам и ногам. Мы не можем ослабить
+охрану леди Реи."
 12765,SUPPORT,"The Goddess's Rite of Rebirth is an important event
-for the Church of Seiros.","День сошествия Богини – важное мероприятие
-для церкви."
+for the Church of Seiros.","Обряд Возрождения Богини — это слишком 
+важное торжество для Церкви Сейрос."
 12765,SUPPORT,"They say it's the day when the goddess will return
-to walk among us.","Говорят, что в этот день Богиня находится среди
-нас."
+to walk among us.","Мол, в этот день поднявшаяся на небеса
+Богиня вернётся на землю."
 12765,SUPPORT,"Not too likely, if you ask me. Uh... Best if you keep
-that to yourself.","Это не слишком вероятно. Эх... Лучше никому
-об этом не говорите."
-12765,SUPPORT,You're skilled. Why won't you battle me?,Вы способны. Почему бы не сразиться?
-12765,SUPPORT,Hmph.,Хмф. 
-12765,SUPPORT,A Hero's Relic...,Геройская реликвия...
-12765,SUPPORT,Do you know something?,Вы что-то знаете?
+that to yourself.","Только вот не верю я... Но ты об этом никому
+не говори."
+12765,SUPPORT,You're skilled. Why won't you battle me?,"Тебе не занимать мастерства. Почему ты 
+не хочешь биться со мной насмерть?.."
+12765,SUPPORT,Hmph.,Тц...
+12765,SUPPORT,A Hero's Relic...,Реликвия Героя...
+12765,SUPPORT,Do you know something?,Ты что-то вспомнила?
 12765,SUPPORT,It represents great power.,Это огромная сила.
 12765,SUPPORT,"However could I know something?
-Still, it is heavy on my mind.","Откуда мне было знать? Но всё равно эта
-мысль не даёт мне покоя."
+Still, it is heavy on my mind.","Ничегошеньки. Но всё равно эта мысль
+не даёт мне покоя."
 12765,SUPPORT,Quite so.,Весьма.
 12765,SUPPORT,"The stone within the sword... A glow of red...
-Hm? Oh, it is nothing.","Камень в мече... Горит красным... Хм?
-Ох, ничего."
+Hm? Oh, it is nothing.","Сияющий красным камень в мече...
+Нет, ничего."
 12765,SUPPORT,"Greetings, Professor! Nothing to report!",Здравия желаю! Докладывать нечего!
 12765,SUPPORT,"The Goddess's Rite of Rebirth is this month, right?
 The monastery gates will be thrown wide open
-on that day!","Обряд возрождения Богини в этом месяце?
-Ворота монастыря будут открыты!"
+on that day!","Значит, Обряд Возрождения Богини в эту луну?
+Монастырь распахнёт свои ворота для всех!"
 12765,SUPPORT,"I'll be working as a guide. I hope I get to guide
-some lovely ladies around... Heh heh...","Я буду гидом. Надеюсь, у меня получится привести
-с собой милых дам, ха-ха..."
+some lovely ladies around... Heh heh...","Меня ещё и провожатым назначили.
+Вот бы побольше молодых девушек пришло..."
 12765,SUPPORT,"On the day of the rite, the monastery will be open to
 the public, including the Holy Mausoleum.","В день обряда монастырь будет открыт для
-общественности. Включая Священный мавзолей."
+мирян — включая Священный мавзолей."
 12765,SUPPORT,"The Holy Mausoleum is where the tomb of the
-divine Seiros lies. There she slumbers, eternally.","Священный мавзолей – место, где покоится
-Сейрос. Там она спит вечным сном."
+divine Seiros lies. There she slumbers, eternally.","В Священном мавзолее находится гроб,
+где спит вечным сном святая пророчица Сейрос."
 12765,SUPPORT,"That's...pretty much all that's in there. Just an
-ancient coffin.",Это... Только это там и есть. Всего лишь гроб.
+ancient coffin.","А что ещё? Больше ничего особенного.
+Там не на что смотреть, кроме гроба."
 12765,SUPPORT,"It's sealed with a powerful magic, to protect against
-would-be grave robbers.","Он запечатан сильной магией, чтобы защитить
-от расхитителей гробниц."
+would-be grave robbers.","Он запечатан могущественной магией, 
+так что открыть его невозможно."
 12765,SUPPORT,"Do you know what this room is? It is the church's
-treasure vault.","Знаете что это за зала? Это сокровищница
-церкви."
+treasure vault.","Вы знаете, что это за зала?
+Это сокровищница Церкви."
 12765,SUPPORT,"I say treasure, but I do not mean silver and gold
 and jewels. It mostly contains weapons, artifacts,
-and the like.","Когда я говорю про сокровищницу, я говорю не
-о золоте или драгоценностях. Там хранятся
-артефакты, оружие и тому подобное."
+and the like.","Но там находятся не золото и драгоценности.
+В основном там хранятся оружие, артефакты,
+и тому подобное."
 12765,SUPPORT,"Anything that would cause too great a stir should it
 be stolen? No. The church knows better than to store
-anything too valuable in such an accessible location.","Что-то, из-за чего может случиться переполох,
-если это украсть? Нет. Церковники лучше знают,
-что такие ценности в доступном месте не хранить."
+anything too valuable in such an accessible location.","Есть ли там вещь, пропажа которой 
+обернётся бедой? Нет, подобное мы
+в таком легкодоступном месте не держим."
 12765,SUPPORT,"Something in the monastery that someone might
 go after? There's so much here I couldn't possibly
-name just one.","Что-то в монастыре, что можно украсть? Здесь
-много всякого. Что-то конкретное я назвать
-не могу."
+name just one.","Есть ли в монастыре то, на что могут позариться?
+Да тут полно всего, одну вещь-то и не выбрать."
 12765,SUPPORT,"Even this here kitchen contains precious wares.
-Wine bottles from centuries past and the like.","Даже на кухне есть кое-что ценное. Древние
-бутылки вина и тому подобное."
+Wine bottles from centuries past and the like.","Даже на кухне есть что-то ценное.
+Вино, которое выдерживалось несколько
+сотен лет, например."
 12765,SUPPORT,"I hear that stuff is fancy, but not very drinkable.
-I doubt anyone would go to the trouble of stealing it.","Слышал, это причудливый напиток, но не то,
-что бы вкусный. Сомневаюсь, что это того
-стоит."
+I doubt anyone would go to the trouble of stealing it.","Но говорят, его всё равно пить невозможно. 
+Так что вряд ли сюда вломятся ради него."
 12765,SUPPORT,"There are numerous books in this library that you
-cannot find anywhere else.","В библиотеке очень много книг, которые нигде
-не найти."
+cannot find anywhere else.","Множество ценных книг можно прочитать
+только в нашей библиотеке."
 12765,SUPPORT,"But once you are here, you can read them easily
 enough. I doubt someone would go to the trouble
-of stealing one.","Но если оказаться здесь, их все можно спокойно
-перечитать. Сомневаюсь, что кто-то стал бы их
-красть."
+of stealing one.","Но поскольку любой может читать их прямо
+здесь, сомневаюсь, что кто-нибудь стал бы
+так сильно рисковать ради кражи."
 12765,SUPPORT,"Sometimes Seteth will dispose of books that are
 deemed inappropriate for the monastery, but that's
-about it.","Иногда Сетес избавляется от книг, что считаются
-не подходящими для монастыря. Но не более."
+about it.","Иногда преподобный Сетес изымает книги,
+сочтённые неуместными для монастыря..."
 12765,SUPPORT,"In a way, I suppose that makes those particular
-volumes more valuable... Right?","В некотором смысле, это делает некоторые тома
-более... Ценными."
+volumes more valuable... Right?","Но по иронии судьбы именно это 
+делает их более ценными."
 12765,SUPPORT,"It would be terrible if the greenhouse was targeted.
-The plants in here are incredibly valuable.","Было бы ужасно, если бы оранжерея оказалась
-целью. Здешние растения очень ценные."
+The plants in here are incredibly valuable.","Плохо будет, если целью окажется оранжерея...
+Растения в ней просто бесценные."
 12765,SUPPORT,"This place contains the heart of Garreg Mach's
-995-year history!","В этом месте находится сердце 995-летней
+995-year history!","Эта оранжерея — сама суть 995-летней
 истории Гаррег Маха!"
 12765,SUPPORT,"So many beautiful flowers... Plants that can save or
-end lives... They are all my precious children.","Здесь так много прекрасных цветов... Растения,
-которые могут излечить или убить... Все они
-мои драгоценные дети."
+end lives... They are all my precious children.","Здесь так много прелестных цветов и трав,
+способных обернуться и лекарством, и ядом... 
+Ах... Мои милые детки..."
 12765,SUPPORT,"The goddess's home is in the sky! She lives on a
-bright and shining star!","Дом Богини находится в небе! Она живёт на
-самой яркой сияющей звезде!"
+bright and shining star!","Дом Богини находится в небе. Она живёт
+на яркой сияющей звезде!"
 12765,SUPPORT,"But in the spring, you can't see that star. That means
-she can't protect Fódlan.","Однако, весной этой звезды не видно.
-Это значит, что она не может защитить Фодлан."
+she can't protect Fódlan.","Но весной эту звезду не видно, и Богиня
+не может защищать Фодлан."
 12765,SUPPORT,"That's why we all celebrate the day when her star
-returns to the sky!","Поэтому мы празднуем день, когда её звезда
-наконец возвращается на небо!"
+returns to the sky!","Поэтому, когда её звезда возвращается
+на небо, все празднуют!"
 12765,SUPPORT,"That's the day of the Rite of Rebirth! See, see?
-I've been studying! I know just about everything!","Это день Обряда Вознесения! Понятно?
-Я учился! Я почти всё знаю!"
-12765,SUPPORT,Our enemy's true target... What could it be?,Настоящая цель врага... Что же это?
+I've been studying! I know just about everything!","И в этот день проходит Обряд Возрождения 
+Богини. Вот, я всё выучил! Я молодец?"
+12765,SUPPORT,Our enemy's true target... What could it be?,"Цель нашего врага... Монастырь может
+похвастаться почти тысячелетней историей."
 12765,SUPPORT,"The monastery has been around for nearly a
 millennium. It's only logical that there are
-secrets here. We'd better investigate.","Монастырю почти тысяча лет. Неудивительно,
-что здесь много тайн. Нужно с этим разобраться."
+secrets here. We'd better investigate.","Я не удивлюсь, если он хранит множество тайн.
+Давайте их выясним."
 12765,SUPPORT,"Would you mind asking around and seeing what you
 can dig up? Once you've uncovered some leads,
-we'll regroup.","Не могли бы вы расспросить людей и выяснить,
-что удастся найти? Когда появятся зацепки,
-то соберёмся снова."
+we'll regroup.","Не могли бы вы расспросить людей в монастыре?
+Обсудим всё, когда появятся зацепки."
 12765,SUPPORT,"We need more information. Is there anyone else
-you could talk to?","Нужно больше информации. Может у тебя есть
-кто на примете, с кем можно поговорить?"
+you could talk to?","Нам нужно немного больше сведений.
+Может, вы с кем-то ещё не поговорили?"
 12765,SUPPORT,"Hmm... There's a place that the church values
-above all others.","Хм-м... Есть место, которое церковь ценит
-сильнее остальных."
+above all others.","Хм-м... Есть место, где хранится нечто
+бесценное для Церкви."
 12765,SUPPORT,"On the day of the rite, it will be open to the public.
-That will make it much easier than usual to access.","В день обряда оно будет доступно для
-общественности. Попасть туда будет проще,
-чем обычно."
+That will make it much easier than usual to access.","В день обряда оно будет открыто для посещения,
+поэтому туда будет легче проникнуть. Это..."
 12765,SUPPORT,The greenhouse?,Оранжерея?
 12765,SUPPORT,The Holy Mausoleum?,Священный мавзолей?
 12765,SUPPORT,The dining hall?,Трапезная?
-12765,SUPPORT,You must be joking.,Ты шутишь?
-12765,SUPPORT,Precisely.,Именно.
+12765,SUPPORT,You must be joking.,Шутить вздумали?
+12765,SUPPORT,Precisely.,"Да, и я так считаю."
 12765,SUPPORT,"We can't know for certain, but it's a distinct
 possibility that the Holy Mausoleum is our
-enemy's target.","Мы не можем точно знать, но вполне возможно,
-что целью врага является Священный мавзолей."
+enemy's target.","Мы не можем знать наверняка, но возможно,
+целью врага является Священный мавзолей."
 12765,SUPPORT,"Oh, have you been tasked with guarding the
 monastery as well?","О, вам тоже поручили охранять монастырь?"
 12765,SUPPORT,"Such a stir over a single letter...but I suppose the
-archbishop's safety is too important to risk.","Такой переполох из-за какого-то письма... Но
-мне кажется, безопасность архиепископа
-важнее риска."
+archbishop's safety is too important to risk.","Такой переполох из-за одного письма. 
+Впрочем, госпожа архиепископ — 
+достаточно важная персона..."
 12765,SUPPORT,"People die in every battle. And it can be by sword or
 spear or magic, but... But depending on who it is
-that died...","В каждой битве гибнут люди — кто-то от клинка,
-кто-то от копья или магии. Но тяжесть утраты зависит
-от того, кем погиб."
-12765,SUPPORT,"Depending on who died, it's different.","Смерть воспринимается по-разному — всё
-зависит от того, кто нас покинул."
-12765,SUPPORT,What do you mean?,Что это значит?
-12765,SUPPORT,It's different if it's someone you know who was lost...,"Другое, когда погибает кто-то из знакомых..."
-12765,SUPPORT,I hope nothing bad happens this month.,"Надеюсь, в этом месяце ничего плохого не
-произойдёт."
-12765,SUPPORT,Is it true you got caught in the fighting?,"Правда, что вас втянули в битву?"
+that died...","Вроде бы все люди равны перед смертью, 
+но нет — всё меняется в зависимости от того, 
+кто на её пороге."
+12765,SUPPORT,"Depending on who died, it's different.","Поневоле задумываешься, как и чья 
+смерть влияет на тех, кто остался."
+12765,SUPPORT,What do you mean?,Что ты имеешь в виду?
+12765,SUPPORT,It's different if it's someone you know who was lost...,"Всё меняется, если умирает кто-то близкий."
+12765,SUPPORT,I hope nothing bad happens this month.,Хе-хе... Хоть бы в эту луну ничего не случилось.
+12765,SUPPORT,Is it true you got caught in the fighting?,"Это правда, что вас втянули в битву?
+Не повезло..."
 12765,SUPPORT,"I'm so thankful you made it out alive. I don't know
-what we would do if we lost you...","Я так рада, что вы выбрались целыми и
-невредимыми. Не знаю, что бы мы делали, если
-бы потеряли тебя..."
+what we would do if we lost you...","Но вы остались живы, так что если взглянуть
+с другой стороны, вам повезло."
 12765,SUPPORT,"I figured it out, Professor. The enemy must be
-targeting Lady Rhea!","Профессор, я понял! Враг точно нацелился на
-леди Рею!"
+targeting Lady Rhea!","Учитель, я всё понял! Настоящая цель
+врага... это леди Рея!"
 12765,SUPPORT,"They're gonna make it seem like they're going after
-something else, but then they're gonna go for her.","Они лишь притворяются, что преследуют что-то
-другое! Тогда они просто нападут на неё!"
+something else, but then they're gonna go for her.","Они притворяются, что это не леди Рея,
+но на самом деле это всё равно леди Рея!"
 12765,SUPPORT,"Impressive, right? I'm telling you, my intuition's
-never wrong.","Впечатляет, да? Я вам говорю, моя интуиция
-меня никогда не подводит!"
+never wrong.","Ну, как вам моя интуиция? Я угадал?"
 12765,SUPPORT,"Oh. Hey, Professor. I was just reading this letter
-from my father.","Ой. Привет, профессор. Я тут прочитал письмо
-от своего отца."
+from my father.","Учитель, послушайте-ка. Мне тут пришло
+ещё одно письмо от отца."
 12765,SUPPORT,"Do you know him? He's a pretty big deal in
-the Empire.","Знаете его? Он довольно большая имперская
-шишка."
+the Empire.",Знаете его? Он та ещё большая шишка в Империи.
 12765,SUPPORT,"He only writes to ask how my training's going, or
-how many monsters I've killed. Stuff like that.","Он спрашивает только о том, как идут мои
-тренировки, сколько монстров я убил. Вроде
-того."
-12765,SUPPORT,So sleepy... Too sleepy...,Как спать хочется... Слишком спать хочется...
+how many monsters I've killed. Stuff like that.","Пишет одно и то же: «Не пропускай ни дня 
+тренировок» или «Ты уже убил хотя бы 
+пару-тройку чудищ?»"
+12765,SUPPORT,So sleepy... Too sleepy...,Спать охота... Очень...
 12765,SUPPORT,"I found an interesting book in the library. Got so
-caught up reading it I forgot to sleep...","Я нашёл интересную книгу в библиотеке. Так
-увлёкся чтением и забыл, что спать пора..."
+caught up reading it I forgot to sleep...","Мне попалась интересная книга в библиотеке.
+Так что я почти не спал..."
 12765,SUPPORT,"Interesting discovery though—the coffins of the Four
 Saints in the sanctum each have their Crests carved
-into them.","Но нашёл интересный факт — на гробах Четырёх 
-Святых вырезаны их Гербы."
-12765,SUPPORT,I'll need to find a way down there to get a look.,Мне нужно попасть туда и проверить.
-12765,SUPPORT,Um... Hi.,Эм... Здрасьте.
+into them.","Я вычитал, что на гробах Четырёх Святых
+в Священном мавзолее вырезаны их Гербы."
+12765,SUPPORT,I'll need to find a way down there to get a look.,Вот бы самому их увидеть...
+12765,SUPPORT,Um... Hi.,"Учитель? Да, это Бернадетта."
 12765,SUPPORT,"If you're looking for something, I probably can't help
-you. I still don't know what's where around here.","Если вы что-то ищете, я вряд ли смогу как-то
-помочь. Я до сих пор не знаю что где находится."
+you. I still don't know what's where around here.","Мне нечем вам помочь. Я сама до сих пор 
+не знаю, где что находится в монастыре."
 12765,SUPPORT,"Right now is, um... Well, right now's OK I guess.
-If you, um, want to chat...a little.","Сейчас, эм... Наверное сейчас подходящий
-момент, думаю... Если... Вы хотите пообщаться..."
-12765,SUPPORT,Didn't I see you in the dining hall last night?,А не вас ли я вчера в трапезной видел?
-12765,SUPPORT,"Hey, I get hungry sometimes. Like anyone else!","Эй, я тоже иногда голодна. Как и все остальные!"
+If you, um, want to chat...a little.","Мы можем просто поговорить через дверь, 
+наверное..."
+12765,SUPPORT,Didn't I see you in the dining hall last night?,А не тебя ли я $EK00видел$EL00видела$EM00 ночью в трапезной?
+12765,SUPPORT,"Hey, I get hungry sometimes. Like anyone else!","М-мне тоже иногда хочется есть!
+И из комнаты я изредка выхожу."
 12765,SUPPORT,"What? Eating at night is bad for you? There's no way
-that's true. Wait, really?","Что? Ночью есть вредно? Ну нет, это не правда.
-Стоп, в самом деле?"
+that's true. Wait, really?","В смысле, я растолстею, если буду есть по ночам?
+Сказки всё это... Что? Это правда?"
 12765,SUPPORT,"Hmm... Setting fire to the stables to distract
-everyone, to cause a commotion.","Хм-м... Поджечь конюшни, чтобы всех отвлечь
-и вызвать переполох."
+everyone, to cause a commotion.","Поджечь конюшни, чтобы вызвать переполох 
+и отвлечь всех разом..."
 12765,SUPPORT,"It is the oldest trick in the book, but I cannot shake
-the thought that our enemies may attempt it...","Это самый старый трюк. Но я не могу отделаться
-от мысли, что враг воспользуется им."
+the thought that our enemies may attempt it...","Это банальный трюк из книг. Но отчего-то 
+я беспокоюсь, что враг им воспользуется."
 12765,SUPPORT,"I will stand guard and watch over the stable...and
-the knights' horses. They are truly magnificent.","Я буду стоять на страже конюшень...
-И рыцарских лошадей. Они просто великолепны."
-12765,SUPPORT,Can you imagine the archbishop being murdered?,"Можете представить, что архиепископа убили?"
-12765,SUPPORT,I prefer not to consider such a gruesome scenario.,"Я предпочитаю не рассматривать столь ужасный
-сценарий."
-12765,SUPPORT,Of course not.,Конечно нет.
-12765,SUPPORT,Frightening thought.,Это пугает.
+the knights' horses. They are truly magnificent.","Но что за дивные кони у рыцарей. Взгляните 
+только, какие мышцы у них на ногах..."
+12765,SUPPORT,Can you imagine the archbishop being murdered?,"Интересно, а что произойдёт, если архиепископа
+на самом деле убьют?.."
+12765,SUPPORT,I prefer not to consider such a gruesome scenario.,"Нет, пожалуй, не стоит мне изводить себя
+настолько ужасной мыслью."
+12765,SUPPORT,Of course not.,"И правда, не стоит."
+12765,SUPPORT,Frightening thought.,Аж мороз по коже...
 12765,SUPPORT,"Awfully calm, aren't you? I wonder what it takes to
-rile you up.","Вы ужасно спокойны. Интересно, что же нужно
-сделать, чтобы вас разозлить?"
-12765,SUPPORT,"That easy to get under your skin, is it?","Так легко вывести из себя, а?"
+rile you up.","А вы удивительно спокойны. Так и хочется узнать, 
+что способно заставить вас потерять самообладание."
+12765,SUPPORT,"That easy to get under your skin, is it?","Так я и поднял эту тему нарочно, чтобы 
+пощекотать вам нервы. Хе-хе-хе..."
 12765,SUPPORT,"In Brigid...assassinations are many. I have also been
-the targeted back in the past.","В Бригиде... много наёмных убийств. Я тоже была
-мишенью."
-12765,SUPPORT,How frightening.,Ужасно.
-12765,SUPPORT,I'm happy you survived.,"Хорошо, что ты жива."
+the targeted back in the past.","В Бригиде... покушения постоянно. Моя жизнь
+тоже... была целью. В прошлом."
+12765,SUPPORT,How frightening.,Это ужасно.
+12765,SUPPORT,I'm happy you survived.,"Хорошо, что ты осталась жива."
 12765,SUPPORT,"The Goddess Tower has an entrance of narrowness.
 That is most good. The windows are not the most
-good though. A target of ease for snipers.","Вход в башню Богини узкий. Это очень хорошо.
-Но вот окна нет. Лёгкая мишень для стрелков."
+good though. A target of ease for snipers.","Вход в Башню Богини узкий — это хорошо.
+Надо следить за окнами — в них могут стрелять."
 12765,SUPPORT,"Fighting to stop a murdering is my specialness...no,
-my specialty. I will show my best work!","Бороться за то, чтобы остановить убйство моя
-особость... Нет, моя специальность. Я покажу
-свою лучшую работу!"
+my specialty. I will show my best work!","Охранять, защищать от покушения я хорошо умею.
+Я буду стараться со всей силой."
 12765,SUPPORT,"If the enemy's aim lies elsewhere, we had better
-discern their true intent quickly.","Есть цель врага другая, нужно быстро определить
-его истинные намерения."
+discern their true intent quickly.","Если у нашего противника иная цель,
+её необходимо выяснить как можно скорее."
 12765,SUPPORT,"As I see it, our best option is to explore every inch
-of the monastery.","На мой взгляд, самый лучший вариант –
-исследовать каждый сантиметр монастыря."
+of the monastery.","На мой взгляд, нам ничего не остаётся,
+кроме как своими глазами заглянуть 
+в каждый уголок монастыря."
 12765,SUPPORT,"We should also speak to everyone here. Let's plan to
-compare notes once you've got a lead.","Нужно поговорить со всеми. А потом обменяемся
-мнениями, как только у вас появится зацепка."
+compare notes once you've got a lead.","А ещё выяснить, что можем, у его обитателей.
+Встретимся вновь, когда у нас появятся зацепки."
 12765,SUPPORT,"Hmm. I'm afraid we'll need more information than
-that. Is there anyone else you could try speaking to?","Хм-м. Боюсь, нужно больше информации. Может
-ещё с кем-то нужно переговорить?"
+that. Is there anyone else you could try speaking to?","Я бы хотел узнать немного больше. Может быть, 
+вы с кем-то ещё не поговорили?"
 12765,SUPPORT,"So... There is something that the church values above
-all else.","Так... Есть нечто, что церковь ценит больше
-всего."
+all else.","Итак... Есть некое место, которое Церковь 
+ценит больше всего."
 12765,SUPPORT,"On the day of the rite, it will be open to the public.
 That will make gaining entry far easier than usual.
-You know the place of which I speak...","В день обряда оно будет доступно для
-общественности. Попасть туда будет проще,
-чем обычно."
+You know the place of which I speak...","В день обряда его двери откроются для всех,
+так что попасть туда будет проще обычного. Это..."
 12765,SUPPORT,The greenhouse?,Оранжерея?
 12765,SUPPORT,The Holy Mausoleum?,Священный мавзолей?
 12765,SUPPORT,The dining hall?,Трапезная?
 12765,SUPPORT,"Whatever would make you think that? This is no
-time for games, Professor.","Почему вы так думаете? Профессор, это не
-игрушки."
+time for games, Professor.","...
+С чего вы так решили?"
 12765,SUPPORT,"Yes, that is the most likely possibility.","Да, скорее всего."
 12765,SUPPORT,"We do not know their objective, but there is a good
 chance that our enemy is planning to target
-the Holy Mausoleum.","Мы не знаем их цель, но есть вероятность, что
-наш враг планирует атаковать Священный
-мавзолей."
+the Holy Mausoleum.","Мы не можем знать наверняка, но вероятно,
+цель противника — Священный мавзолей."
 12765,SUPPORT,"All this talk of assassination plots... It brings back
 dark memories I prefer to keep buried. I doubt
-there is any correlation, and yet...","Все эти разговоры о покушении... Навевают
-мрачные воспоминания, о которых я хочу забыть.
-Сомневаюсь, что это связано, но..."
+there is any correlation, and yet...","Все эти разговоры о покушении... навевают
+дурные воспоминания. Я сомневаюсь, что
+между ними есть связь, но..."
 12765,SUPPORT,"Ah, it is nothing. I am sorry for allowing my mind
 to wander. My focus should be solely on guarding
-the monastery right now.","Ах, ничего. Простите, я задумался. Мне нужно
-сосредоточиться исключительно на охране
-монастыря."
-12765,SUPPORT,The monks declined my offer of assistance.,"Монахи отказались от моего предложения
-помочь."
+the monastery right now.","Ох, простите. Сейчас необходимо сосредоточиться
+на охране монастыря."
+12765,SUPPORT,The monks declined my offer of assistance.,"Я предложил монахам свою помощь,
+но они её не приняли."
 12765,SUPPORT,"They said that no one from Duscur is to be trusted,
-especially now.","Они сказали, что никому из Даскара нельзя
-доверять. Особенно сейчас."
-12765,SUPPORT,"Given the circumstances, I cannot fault them.","Учитывая обстоятельства, я не могу их винить."
+especially now.","Мол: «Даскарцы могут предать в любой момент — 
+может быть, они уже участвуют в заговоре»."
+12765,SUPPORT,"Given the circumstances, I cannot fault them.","Думаю, в такой обстановке им тоже неспокойно."
 12765,SUPPORT,"No classes on a festival day! I thought I'd get to
 spend all day relaxing in the company of some
-lovely ladies, but now this mess has happened.","В праздник занятий не будет! Я думал, что смогу
-весь день, отдыхать в компании милых дам, но
-теперь случилась эта неразбериха."
+lovely ladies, but now this mess has happened.","Эх, я-то думал, что можно будет весь день
+баклуши бить, раз уж в день обряда лекций
+не будет..."
 12765,SUPPORT,"Hey, Professor, I know there's talk of an assassination
 attempt, but do you really think they'll do it on the
-day of the Rite of Rebirth?","Профессор, я знаю, что ходят разговоры о
-покушении, но вы в самом деле думаете, что
-это произойдёт в день Обряда Возрождения?"
-12765,SUPPORT,I feel like security would be looser some other time.,"Мне кажется, в другой день охраны было бы
-меньше."
+day of the Rite of Rebirth?","Учитель, а вот если бы вы планировали покушение,
+то стали бы устраивать его специально в день обряда?"
+12765,SUPPORT,I feel like security would be looser some other time.,"Ведь в прочие дни караула выставлено
+куда как меньше."
 12765,SUPPORT,"Is there some reason why it has to happen on
-that day?","Есть ведь какая-то причина, почему они выбрали
-именно этот день?"
+that day?","Или есть какая-то причина, почему всё 
+нужно сделать именно в этот день?"
 12765,SUPPORT,"Professor, while the investigation is important,
-don't forget to make time for your training.","Профессор, не смотря на то, что расследование
-очень важно, не забывайте об обучении."
-12765,SUPPORT,"If we have to battle and cannot win, all will be lost.","Если нам придётся сражаться и мы не победим,
-всё будет кончено."
+don't forget to make time for your training.","Учитель, расследование — это важно,
+но мы не должны забрасывать тренировки."
+12765,SUPPORT,"If we have to battle and cannot win, all will be lost.","Если придётся сражаться, а мы потерпим 
+поражение, то все наши усилия пойдут прахом."
 12765,SUPPORT,"We don't know who our enemy is, so we must be
-prepared for anything.","Мы не знаем ничего о нашем враге, поэтому
-мы должны быть готовы ко всему."
+prepared for anything.","Поскольку мы не знаем, кто наш противник,
+лучше проявлять осторожность."
 12765,SUPPORT,"Lady Rhea lifts the spirits of all the people of Fódlan.
-We cannot allow her to come to any harm.","Леди Рея поднимает дух жителей Фодлана. Мы
-не можем позволить, чтобы ей причинили вред."
+We cannot allow her to come to any harm.","Леди Рея — духовная опора всех в Фодлане.
+Нельзя допустить никакого покушения на неё."
 12765,SUPPORT,"The monastery holds many treasures. Maybe the
-enemy is after one of those?","В монастыре много сокровищ. Возможно,
-врагу нужным именно они?"
+enemy is after one of those?","В монастыре много разных сокровищ.
+Возможно, именно они нужны врагу."
 12765,SUPPORT,"Even so, the idea of stealing from a church is
-just horrible...","Тем не менее, воровать у церкви просто
-ужасно..."
-12765,SUPPORT,Hmm. Professor Jeritza seems very familiar to me...,Хм-м. Профессор Ерица кажется мне знакомым...
+just horrible...","Но как ни посмотри, сама мысль украсть
+имущество из церкви — это ужасно."
+12765,SUPPORT,Hmm. Professor Jeritza seems very familiar to me...,Хм-м... Учитель Ерица похож на одного моего знакомого.
 12765,SUPPORT,"But I don't recognize his name. I guess the
-resemblance could be coincidental...","Но его имя мне незнакомо. Может они просто
-похожи..."
+resemblance could be coincidental...","Но у них разные имена и фамилии.
+Может быть, они просто похожи?.."
 12765,SUPPORT,"I bought the ingredients for making some sweet
 treats I can't wait to eats! Huh? Oh! I know it looks
-like I'm fooling around, but I'm not.","Я купила всё для приготовления сладостей. Хм!
-Ой! Со стороны кажется, что я дурачусь, но это
-совсем не так!"
+like I'm fooling around, but I'm not.","Хе-хе, а я купила ингредиенты для сладостей.
+О, но я не развлечения ради это сделала!"
 12765,SUPPORT,"I'm preparing for potential battle during my patrol
 by making sure I have plenty of food I can eat while
-walking. Smart, huh?","Я готовлюсь к возможной битве, что может быть во
-время моего патрулирования. Нужно чтобы у меня
-была еда, что можно съесть находу. Здорово да?"
+walking. Smart, huh?","Вдруг нам в дозоре придётся вступить в бой?
+Вот я и запасаюсь провизией, которую удобно
+взять с собой."
 12765,SUPPORT,Good thinking.,Умно.
-12765,SUPPORT,You're making patrol sweets?,Ты готовишь сладости для патрулирования?
+12765,SUPPORT,You're making patrol sweets?,Но почему именно сладостями?..
 12765,SUPPORT,"I know! Once they're ready, I promise to share some
-with you.","А то! Как всё будет готово, я с вами поделюсь."
+with you.","Хе-хе, а то! Когда я всё испеку, то поделюсь и с вами."
 12765,SUPPORT,"I just thought I'd be more alert if I had something
 sweet in my tummy. Oh, wait! Was it spicy food
-that you liked, Professor?","Я подумала, что буду внимательнее, если съем
-что-то сладкое. О, подождите! Вам нравилась
-острая пища, профессор?"
+that you liked, Professor?","Я подумала, что от сладкого становятся бодрее...
+Ох, или вы любите острое, учитель?"
 12765,SUPPORT,"Have you heard? Rumor has it that death himself
-has been appearing in Garreg Mach.","Слышали? Ходят слухи, что в Гаррег Махе
-появилась сама смерть..."
+has been appearing in Garreg Mach.","Вы слышали? Ходят слухи, что в посаде 
+Гаррег Маха по улицам бродит сама Смерть..."
 12765,SUPPORT,"They say he appears every night and kidnaps folks.
-I wonder what happens to them...","Говорят, она появляется каждую ночь и похищает
-людей. Интересно, что с ними случается..."
+I wonder what happens to them...","Говорят, каждую ночь она кого-то уносит...
+Интересно, что происходит с этими людьми?"
 12765,SUPPORT,"Sending an assassin to the monastery, hm? Hopefully
-it's someone worth crossing blades with.","Послали убийцу в монастырь? Надеюсь, это
-будет тот, с кем можно скрестить клинки."
-12765,SUPPORT,I hope so too.,Надеюсь на это.
-12765,SUPPORT,I hope we can avoid bloodshed.,"Надеюсь, обойдёмся без кровопролития."
-12765,SUPPORT,It seems we're cut from the same cloth.,"Кажется, мы сделаны из одного теста."
-12765,SUPPORT,You're entitled to your opinion.,"Можете думать, как хотите."
+it's someone worth crossing blades with.","Так по душу Её Высокопреосвященства 
+послали убийцу. Надеюсь, он достоин 
+того, чтобы скрестить с ним клинки."
+12765,SUPPORT,I hope so too.,Я тоже.
+12765,SUPPORT,I hope we can avoid bloodshed.,Нам следовало бы избегать боя.
+12765,SUPPORT,It seems we're cut from the same cloth.,"Хм. Похоже, мы с вами сделаны из одного теста."
+12765,SUPPORT,You're entitled to your opinion.,Это вы так считаете.
 12765,SUPPORT,"Lord Lonato's rebellion may have been quelled,
 but the unrest in Faerghus isn't dying down
-anytime soon.","Возможно, восстание Лонато и подавлено. Но
-беспорядки в Фаэргусе ещё какое-то время
-не утихнут."
+anytime soon.","Может, восстание лорда Лонато и подавлено,
+но смута в Фаэргусе ещё не скоро уляжется."
 12765,SUPPORT,"The boar prince should hurry up and claim
 the throne, rather than letting old customs hold
-him back. ","Принцу-кабану нужно потребовать трон, а не
-позволять сдерживать его старым обычаям."
-12765,SUPPORT,I can't stop thinking about Lonato...,Не могу не думать о Лонато...
+him back. ","Кабану бы давно трон занять, а не раболепствовать
+перед трухлявыми обычаями."
+12765,SUPPORT,I can't stop thinking about Lonato...,"Учитель... Простите, я всё думаю о господине Лонато."
 12765,SUPPORT,"I'm sorry, Professor. I know this isn't the time, but...
-I just can't get past it.","Простите, профессор. Знаю, неподходящее
-время, но... Я не могу просто пройти мимо."
+I just can't get past it.","Простите мою слабость — и в такое время...
+Я всё никак не могу смириться с этим."
 12765,SUPPORT,There's nothing to be done.,Ничего уже не поделать.
-12765,SUPPORT,Pull yourself together.,Соберись.
+12765,SUPPORT,Pull yourself together.,Крепись.
 12765,SUPPORT,"Thank you. No matter what happens, I promise you
-I'll do my part.","Спасибо. Что бы ни случилось, обещаю, что
-выполню свою часть работы."
+I'll do my part.",Спасибо. Это не помешает мне исполнять свой долг.
 12765,SUPPORT,"I checked on my brother and sister who were living
-in Castle Gaspard. Thankfully they're all right.","Я навестил своих брата с сестрой, которые
-живут в замке Гаспар. К счастью, с ними всё
-хорошо."
+in Castle Gaspard. Thankfully they're all right.","К слову, с моими братом и сестрой, которые 
+жили в замке Гаспар, всё хорошо."
 12765,SUPPORT,"I was worried because they're both so young, but the
-church in the castle town offered to take them in.","Я переживал, потому что они младшие. Но
-церковь в замковом городе предложила
-приютить их."
-12765,SUPPORT,"That much, at least, is a big relief.",Хотя бы поэтому я почувствовал облегчение.
+church in the castle town offered to take them in.","Они ещё совсем маленькие — похоже, им 
+предложила приют церковь в предместье."
+12765,SUPPORT,"That much, at least, is a big relief.","Так что мне немного легче на душе,
+несмотря на всё происходящее."
 12765,SUPPORT,"To figure out our foe's intentions, we need
-information. Lots of it. Or any, at the least.","Чтобы выяснить намерения нашего врага, нам
-нужна информация. Много. Хоть какой-то."
+information. Lots of it. Or any, at the least.","Чтобы рассуждать о намерениях нашего врага, 
+нужно немного больше сведений."
 12765,SUPPORT,"For now, try going around the monastery
-and looking for suspicious locations.","Попробуйте прогуляться по монастырю и
-поискать подозрительные места."
+and looking for suspicious locations.","Давайте вы пока прогуляетесь по монастырю,
+поищете что-нибудь подозрительное."
 12765,SUPPORT,"You should also try chatting folks up to see if they
 know anything. Once we've got things narrowed
-down, let's meet up and compare notes.","Так же нужно поговорить с людьми, вдруг они
-что-то знают. Как только что-нибудь узнаем,
-встретимся и сравним наши записи."
+down, let's meet up and compare notes.","Если найдёте кого-то, расспросите.
+А как наметится что, поговорим снова."
 12765,SUPPORT,"Hmm... We still don't have enough to go on,
-Teach. Let's try looking around a little more.","Хм-м... Недостаточно, профессор. Давайте
-ещё немного осмотримся."
+Teach. Let's try looking around a little more.","Хм-м... Пока ничего не складывается.
+Учитель, вы не могли бы ещё поискать?"
 12765,SUPPORT,"Hmm. Something the church values above
-all else...",Хм-м. Что же церковь ценит превыше всего...
+all else...",Понятно. Самое важное место для Церкви...
 12765,SUPPORT,"And on the day of the rite, it'll be open to
 the public, making it easier than ever to
-get inside. That's gotta be it, right?","В день обряда оно будет доступно для
-общественности. Попасть туда будет проще,
-чем обычно. Верно?"
+get inside. That's gotta be it, right?","Оно будет открыто в день обряда, так что 
+проникнуть туда будет проще обычного. Это..."
 12765,SUPPORT,The greenhouse?,Оранжерея?
 12765,SUPPORT,The Holy Mausoleum?,Священный мавзолей?
 12765,SUPPORT,The dining hall?,Трапезная?
-12765,SUPPORT,That would be a resounding no.,Определённо нет.
-12765,SUPPORT,Bullseye.,В яблочко.
+12765,SUPPORT,That would be a resounding no.,Да нет же.
+12765,SUPPORT,Bullseye.,"Да, и я так считаю."
 12765,SUPPORT,"We don't know the enemy's intentions, not yet.
 But our best bet is that their target will be the
-Holy Mausoleum.","Намерений врага мы не знаем. Но нашей лучшей
-ставкой будет то, что они нацелились на
-мавзолей."
+Holy Mausoleum.","Мы не знаем цели противника наверняка,
+но я бы поставил на Священный мавзолей."
 12765,SUPPORT,"There's been talk of an attempt on Rhea's life.
-We've been ordered to help the knights patrol.","Ходили слухи о покушении на Рею. Нам приказали
-помочь рыцарям патрулировать."
+We've been ordered to help the knights patrol.","Я слышал, что на Рею готовится покушение.
+Нам тоже отдали приказ заступить в караул."
 12765,SUPPORT,"Could that possibly mean that Rhea isn't
-beloved by everyone the world over?","Значит ли это, что Рею любят во всём мире?"
-12765,SUPPORT,Are we really just taking Claude's word for it?,Мы в самом деле поверим Клоду на слово?
+beloved by everyone the world over?","Раз уж поползли такие слухи, значит,
+не так уж единодушно её и любят?"
+12765,SUPPORT,Are we really just taking Claude's word for it?,Вы и правда собираетесь прислушаться к Клоду?
 12765,SUPPORT,"If so, I doubt anything will come of this. It is all
-probably just some sort of distasteful joke.","Если да, то я сомневаюсь, что из этого что-то
-выйдет. Наверное, это всего лишь какая-то
-противная шутка."
+probably just some sort of distasteful joke.","Моё предположение: ничего не случится.
+Наверное, это тайное письмо — всего лишь
+чья-то злая шутка."
 12765,SUPPORT,"I find it highly unlikely that anyone would be foolish
-enough to barge in here and cause a disturbance.","Я нахожу маловероятным то, что кто-то
-ворвётся сюда и начнёт беспорядки."
+enough to barge in here and cause a disturbance.","Маловероятно, что хоть кто-то проникнет
+в монастырь, чтобы устроить беспорядки."
 12765,SUPPORT,"The Goddess's Rite of Rebirth is the most significant
-ritual for the Church of Seiros.","Обряд возрождения Богини – самый значимый
-ритуал для Церкви Сейрос."
+ritual for the Church of Seiros.","Обряд Возрождения Богини считается самым
+значимым ритуалом Церкви Сейрос."
 12765,SUPPORT,"Could it be that someone has spread these rumors of
 an assassination plot merely with the intention to
-hinder the celebration?","Может быть, кто-то распустил эти слухи о
-заговоре специально, чтобы помешать
-празднованию?"
+hinder the celebration?","Может быть, кто-то распустил слух о покушении
+специально, чтобы помешать его проведению?"
 12765,SUPPORT,"I bet the enemy's using this assassination nonsense
-just to sneak in and raid the pantry.","Бьюсь об заклад, враги используют эту ерунду с
-убийствами только для того, чтобы проникнуть
-и ограбить кладовую."
-12765,SUPPORT,"What do you think, Professor?","Профессор, а вы что думаете?"
-12765,SUPPORT,You may be right.,Возможно ты прав.
-12765,SUPPORT,I don't think so.,Мне не нравится.
+just to sneak in and raid the pantry.","Я думаю, наш враг нарочно прикроется суетой из-за 
+покушения, чтобы совершить набег на кладовую с едой."
+12765,SUPPORT,"What do you think, Professor?","Как вам моё умозаключение, учитель?"
+12765,SUPPORT,You may be right.,"Возможно, ты прав."
+12765,SUPPORT,I don't think so.,Я так не думаю.
 12765,SUPPORT,"Oh, I'm right all right. My animal instinct is telling
-me that the enemy is after our best meats.","О, я прав. Моё чутьё подсказывает мне, что враг
-охотится за нашим лучшим мясом."
+me that the enemy is after our best meats.","Вот-вот. Бьюсь об заклад, цель нашего врага — 
+мясо. Мне это подсказывает звериное чутьё!"
 12765,SUPPORT,"You don't think so? Then dinner's on you if it turns
-out I was right!","Не думаете, значит? Тогда, если я окажусь
-прав, вы меня ужином угостите."
+out I was right!","Правда? А давайте, если моё умозаключение
+окажется правильным, вы меня угостите?"
 12765,SUPPORT,"The monastery's so big. How can we narrow down
-the list of possible targets?","Монастырь слишком большой. Как же нам
-сузить список возможных целей?"
+the list of possible targets?","Монастырь огромен... Может, нам как-нибудь
+удастся сократить список возможных целей?"
 12765,SUPPORT,"The only places I can think of are the vault and
-the library, and... I guess that's it.","Единственные места, что приходят мне на ум,
-это хранилище, библиотека и... Всё."
+the library, and... I guess that's it.","Мне на ум приходят сокровищница,
+библиотека и... всё."
 12765,SUPPORT,"With the whole monastery preparing for the
 Goddess's Rite of Rebirth this month, it feels
-like everyone's a little on edge...","Из-за того, что весь монастырь готовится к
-обряду возрождения Богини, кажется, что все
-немного на взводе."
+like everyone's a little on edge...","В эту луну перед Обрядом Возрождения Богини
+в монастыре чувствуется совершенно иное 
+напряжение."
 12765,SUPPORT,"Seems like donations to the monastery aren't actually
-kept here.","Похоже, пожертвования монастырю здесь не
-хранятся."
+kept here.","Похоже, деньгами, которые жертвует знать,
+распоряжаются за пределами монастыря."
 12765,SUPPORT,"That means the enemy isn't likely to be interested in
-money. We should turn our attention elsewhere.","Это значит, что врагу вряд ли нужны деньги.
-Нужно подумать о чём-то другом."
+money. We should turn our attention elsewhere.","То есть вряд ли цель врага — это деньги.
+А что ещё?.."
 12765,SUPPORT,"Then again, I guess some of the plants in the
 greenhouse could sell for a lot. But that can't really
-be it, can it?","С другой стороны, мне кажется, что некоторые
-растения в оранжерее можно продать за
-немалую сумму."
+be it, can it?","Говорят, за некоторые растения из оранжереи 
+можно получить неплохие барыши, но... Нет, не то."
 12765,SUPPORT,"Hey, did you hear? A knight wielding a scythe is
-roaming around town at night.","Вы слышали? По ночам рыцарь с косой бродит
-по ночному городу."
-12765,SUPPORT,"If he's a villain, I'd like to get the measure of him.","Если он злодей, мне бы хотелось его оценить."
+roaming around town at night.","Вы слышали? Судачат, что в посаде по ночам
+бродит всадник — сама Смерть с косой."
+12765,SUPPORT,"If he's a villain, I'd like to get the measure of him.","Вот бы проверить себя в деле против него,
+если это душегуб какой."
 12765,SUPPORT,"I don't know who's to blame for all this commotion,
-but it's frankly a huge inconvenience.","Не знаю кто виноват во всей этой шумихе, но
-это доставляет огромные неудобства."
+but it's frankly a huge inconvenience.","Не знаю, кто затеял всю эту шумиху, 
+но честно говоря, она доставляет 
+массу неудобств."
 12765,SUPPORT,"With everyone stuck on guard duty, our study and
-training time has been drastically reduced.","Из-за того, что все несут службу в карауле,
-время тренировок и обучения значительно
-сократилось."
-12765,SUPPORT,Some things are more important than that.,Некоторые вещи важнее этого.
-12765,SUPPORT,I agree—it's very inconvenient.,"Да, это очень неудобно."
+training time has been drastically reduced.","Из-за того, что нас поставили в караул,
+времени на тренировки и учёбу стало меньше."
+12765,SUPPORT,Some things are more important than that.,Есть вещи и поважнее учёбы.
+12765,SUPPORT,I agree—it's very inconvenient.,Мне всё это тоже доставляет неудобства.
 12765,SUPPORT,"Yes, yes, I understand that. But it doesn't change the
-fact that it's a royal pain.","Да, я понимаю. Но это не меняет того факта,
-что это та ещё головная боль."
+fact that it's a royal pain.","Я знаю, но удобнее от этого не становится."
 12765,SUPPORT,"Indeed. For now, let's do all we can to find and
-dispose of our enemy.","Верно. Давайте сделаем всё возможное чтобы
-найти и избавиться от врага."
+dispose of our enemy.","Вот-вот. Давайте сами найдём этого врага
+и зададим ему трёпку."
 12765,SUPPORT,"Hello! I'm in charge of managing all records for the
 Golden Deer House. Oh, but I don't have any
-information of note right now.","Здравствуйте! Я отвечаю за ведение всех записей
-Дома Золотого Оленя. Ой, но у меня сейчас нет
-никакой важной информации."
+information of note right now.","Здравствуйте, я Хильда, отвечаю за организацию
+сведений в доме Золотых Оленей! Сейчас никаких 
+стоящих зацепок нет!"
 12765,SUPPORT,"Go ahead and continue your investigation. And put a
-little extra effort into it, please!","Продолжайте своё исследование. И приложите
-к этому все свои силы, пожалуйста!"
+little extra effort into it, please!","Пожалуйста, продолжайте расследование!
+Ну, с Богиней!"
 12765,SUPPORT,"Oh, you already finished the investigation? I guess I
-missed my time to shine...","О, вы уже закончили расследование? Чтож,
-я упустил свой шанс..."
+missed my time to shine...","О, расследование уже окончено?
+А чего я тогда тут сидела?.."
 12765,SUPPORT,"Did you know that, on the last day of the rite, the
-monastery's open to the general public?","А вы знаете, что в последний день обряда
-монастырь открыт для общественности?"
-12765,SUPPORT,It's kinda fun. It makes the place feel like a festival.,"Довольно весело. Из-за этого монастырь
-похож на место для фестиваля."
+monastery's open to the general public?","А вы знали, что в день обряда монастырь
+посещает полно мирян?"
+12765,SUPPORT,It's kinda fun. It makes the place feel like a festival.,Будет как на празднике — я жду не дождусь!
 12765,SUPPORT,"It seems there were forces opposing the church,
-beyond Lord Lonato...","Похоже, противниками церкви были не только
-силы лорда Лонато.."
-12765,SUPPORT,I never thought such forces could exist in this world.,"Никогда бы не подумала, что подобные силы вообще
-могут существовать в этом мире."
-12765,SUPPORT,It makes sense that the church has enemies.,"Понятно, что у церкви есть враги."
-12765,SUPPORT,We only know a small part of this world.,Мы знаем лишь малую часть этого мира.
+beyond Lord Lonato...","По-видимому, у Церкви есть и другие 
+противники, помимо лорда Лонато..."
+12765,SUPPORT,I never thought such forces could exist in this world.,"Я и не думала, что такое возможно на белом свете."
+12765,SUPPORT,It makes sense that the church has enemies.,"Естественно, что у Церкви есть враги."
+12765,SUPPORT,We only know a small part of this world.,Видимый нам белый свет — лишь малая часть мира.
 12765,SUPPORT,"I don't understand. What would they have against
-the church?","Не понимаю. Что они могут иметь против
-церкви?"
-12765,SUPPORT,I suppose that may be true...,Возможно это правда...
+the church?","Как можно восстать против Богини...
+Мне этого не понять."
+12765,SUPPORT,I suppose that may be true...,"Возможно, вы правы."
 12765,SUPPORT,"People seem to think that all the Knights of Seiros
 are equal, but that isn't quite so. There are many
-distinguishing ranks within the order.","Люди думают, что все рыцари Сейрос равны,
-но это не совсем так. В ордене существует много
-отличительных званий."
+distinguishing ranks within the order.","Нас всех называют Рыцарями Сейрос, 
+но внутри ордена есть своя иерархия."
 12765,SUPPORT,"For example, there are squires, who are training to
-become knights, as well as full knights, like myself.","Например, оруженосцы. Они только учатся, чтобы
-стать рыцарями. Полноценные рыцари, такие
-как я."
+become knights, as well as full knights, like myself.","Если кратко, то есть оруженосцы — они только
+учатся, чтобы стать рыцарями; есть рядовые
+рыцари вроде меня..."
 12765,SUPPORT,"Oh, and then we have the holy knights, such as
 Catherine. Those are the knights that can wield
-a Hero's Relic.","О, а еще у нас есть святые рыцари, такие как
-Катерина. Это рыцари, что могут владеть
-геройской реликвией."
+a Hero's Relic.","А есть и святые рыцари, такие как леди Катерина,
+которые владеют Реликвиями Героев."
 12765,SUPPORT,"Have you heard of the War of the Eagle and Lion?
 It was the battle that won the Kingdom its
-independence from the Empire.","Слышали о битве орла и льва? Это битва, в
-которой Королевство получило независимость
-от Империи."
+independence from the Empire.","Вы знаете о войне Орла и Льва? Именно в ней
+Королевство отвоевало независимость у Империи."
 12765,SUPPORT,"Even the Church of Seiros had no choice but to
 recognize the courage of Loog, the King of Lions,
-who emerged victorious.","Даже у Церкви Сейрос не было другого выбора,
-кроме как признать мужество Луга, Короля
-львов, который вышел из битвы победителем."
+who emerged victorious.","Церковь Сейрос признала доблесть победителя —
+Луга — Короля Львов..."
 12765,SUPPORT,"The church awarded him a crown and the right to
 govern the Faerghus region, backing him in his bid
-to found the Holy Kingdom of Faerghus.","Церковь короновала его короной и дала право
-управлять регионом Фаэргус, поддержав его 
-стремление основать Священное Королевство Фаэргус."
+to found the Holy Kingdom of Faerghus.","...благословила его короной и землями —
+так и было основано королевство Фаэргус."
 12765,SUPPORT,"In return, Loog agreed to make the Church of Seiros
 the religion of his territory, and permitted them to
-publicly proselytize across the Kingdom.","Взамен Луг согласился сделать Церковь Сейрос
-религией своего королевства и разрешил им
-публично проповедовать по всей его территории."
+publicly proselytize across the Kingdom.","Луг, в свою очередь, сделал учение Сейрос
+государственной верой и официально разрешил
+проповедовать на своей земле."
 12765,SUPPORT,"In the 400 years since, the church and the Kingdom
-have continued to maintain very close relations.","Последующие 400 лет церковь и Королевство
-продолжили поддерживать очень близкие
-отношения."
+have continued to maintain very close relations.","И вот уже четыреста лет Церковь и Королевство
+сохраняют очень тесные отношения."
 12765,SUPPORT,"I've heard talk of students wandering the monastery
-late at night.","Я слышал разговоры о студентах, которые
-бродят по монастырю поздно ночью."
+late at night.","Эх... Я слышала, что по монастырю поздно
+ночью шатаются какие-то студенты..."
 12765,SUPPORT,"They wouldn't happen to be from your class,
 would they? Please keep your students in line,
-Professor. Kids these days...","Они не из вашего класса? Профессор, пожалуйста,
-держите их на коротком поводке. Дети нынче..."
+Professor. Kids these days...","Не ваши подопечные, случаем? Право слово,
+вам бы приструнить их как следует!"
 12765,SUPPORT,"About 20 or so years ago, there was a big fire in
-Garreg Mach.","Около 20 лет назал в Гаррег Махе случился
-большой пожар."
+Garreg Mach.","Около двадцати лет назад в Гаррег Махе
+случился большой пожар."
 12765,SUPPORT,"On that day, Captain Jeralt went missing. Everyone
-thought he was dead...","В тот день пропал капитан Джеральт. Все думали,
-что он погиб..."
+thought he was dead...","Как раз тогда пропал сэр Джеральт, и мы уж
+грешным делом подумали, что он погиб..."
 12765,SUPPORT,"It never occurred to me that he might actually have
 survived. The truly strange part is that, in all those
-years, he hasn't changed a bit...","Мне и в голову не пришло, что он мог выжить.
-Странно ещё и то, что за все эти годы он
-ничуть не изменился..."
+years, he hasn't changed a bit...","Вот уж не думал, что увижу его в живых.
+Столько лет прошло, а он ничуть не изменился..."
 12765,SUPPORT,"That boy who assists the archbishop...
 Cyril, I believe?","Мальчик, что помогает архиепископу...
 Кирилл, кажется?"
 12765,SUPPORT,"I hear he's originally from a foreign land to the east
-called Almyra.","Я слышал, он родом из другой станы на востоке,
-называется Пальмира."
+called Almyra.","Говорят, он родом из Пальмиры — чужеземного 
+края на востоке."
 12765,SUPPORT,"I know he's still only a child, but I do wonder
-about his true intentions...","Знаю, он лишь ребёнок, но хочется знать о
-его намерениях..."
+about his true intentions...","Он ещё совсем дитя, но кто знает,
+что у него на уме..."
 12766,SUPPORT,"You must be rather bewildered by the power
 that was hidden within.","Должно быть тебя сбила с толку сила, что
 таится в тебе."
@@ -196984,13 +196942,13 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,Such power dwells within?,Такая сила таится внутри?
 4,MSGDATA,I'm stronger than before.,Я стала сильнее.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I must get stronger.,Мне нужно стать сильнее.
+4,MSGDATA,I must get stronger.,Я стану ещё сильнее.
 4,MSGDATA,My ambitions are within reach.,Мои амбиции вот-вот исполнятся.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I must keep aiming higher.,Мне нужно продолжать стремиться к большему.
 4,MSGDATA,Only the strong succeed.,Бессильный ничего не добьётся.
-4,MSGDATA,A consequence of the blood I've spilled.,Плоды пролитой крови.
-4,MSGDATA,Progress suits me well.,Успех меня вполне устраивает.
+4,MSGDATA,A consequence of the blood I've spilled.,Я всего лишь привык отнимать жизни.
+4,MSGDATA,Progress suits me well.,А я не топчусь на месте!
 4,MSGDATA,I'm that much closer to my goal.,Я стал ближе к своей цели.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Any experience is worth having.,Каждый опыт ценен.
@@ -196999,8 +196957,8 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,Always getting stronger.,Всегда становлюсь сильнее.
 4,MSGDATA,I'll take all the strength I can get.,Даже немного силы мне в помощь.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I think I'm improving.,"Думаю, я развиваюсь."
-4,MSGDATA,I think I'm improving.,"Думаю, я развиваюсь."
+4,MSGDATA,I think I'm improving.,"Я чувствую, как развиваюсь."
+4,MSGDATA,I think I'm improving.,"Я чувствую, как развиваюсь."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,"Pretty good, don't ya think?","Неплохо, не находите?"
 4,MSGDATA,That's a win for everyone.,Все в выигрыше.
@@ -197020,8 +196978,8 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,"Stronger, huh? We'll see.","Становлюсь сильнее, да? Посмотрим."
 4,MSGDATA,I fight and grow stronger. Only natural.,В бою я становлюсь сильнее — это естественно.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I'll stick with it.,Это я оставлю.
-4,MSGDATA,I'll keep moving forward.,Я неуклонно двигаюсь вперёд.
+4,MSGDATA,I'll stick with it.,Я буду продолжать в том же духе!
+4,MSGDATA,I'll keep moving forward.,"Постепенно, шаг за шагом..."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,This is what a real man looks like.,Именно так выглядит настоящий мужчина.
 4,MSGDATA,Need to pull my weight.,Нельзя отставать.
@@ -197289,10 +197247,10 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 отдаляю смерть..."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I'm getting stronger. I can feel it.,"Я чувствую, как становлюсь сильнее."
-4,MSGDATA,"With this strength, I can protect them all.","Я не позволю никому умереть. Моя сила служит
-этой цели."
+4,MSGDATA,"With this strength, I can protect them all.","Я не позволю никому умереть. 
+Моя сила служит этой цели."
 4,MSGDATA,My strength is in the service of revenge.,Вся эта сила служит скорби.
-4,MSGDATA,I expected as much.,Как и ожидалось.
+4,MSGDATA,I expected as much.,Этого я и ожидал.
 4,MSGDATA,More battles means more strength.,Больше битв — больше силы.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,This strength will serve Lady Edelgard well!,Это сила хорошо послужит леди Эдельгард!
@@ -197301,10 +197259,10 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,The noble standard.,Благородный стандарт.
 4,MSGDATA,I'm continuing to improve.,Тренировка для рывка вперёд.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,If only my research had such results.,"Если бы только мои исследования давали 
-такие результаты."
-4,MSGDATA,If only progress didn't require so much work.,"Если бы только мои исследования давали 
-такие результаты."
+4,MSGDATA,If only my research had such results.,"Как жаль, что нельзя стать сильнее,
+занимаясь только наукой."
+4,MSGDATA,If only progress didn't require so much work.,"Как жаль, что нельзя стать сильнее,
+занимаясь только наукой."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Now I can do so much better!,Теперь я могу делать всё гораздо лучше!
 4,MSGDATA,The results speak for themselves.,Результаты говорят сами за себя.
@@ -197354,8 +197312,8 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,I wonder how much more I can learn.,"Интересно, сколько ещё я могу узнать."
 4,MSGDATA,I want to learn even more.,Я хочу стать ещё сильнее!
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,"I'm still a delicate flower, you know.","Я всё ещё нежный цветок, знаете ли."
-4,MSGDATA,I still have a long way to go.,Мне предстоит ещё долгий путь.
+4,MSGDATA,"I'm still a delicate flower, you know.",Всё равно я остаюсь хрупкой девушкой!
+4,MSGDATA,I still have a long way to go.,Мне ещё предстоит долгий путь.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Can't get comfortable.,Мне этого не хватает.
 4,MSGDATA,I'll keep pushing myself.,"Дисциплина, только и всего!"
@@ -197588,23 +197546,23 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,Another step forward.,Ещё один... шаг вперёд?
 4,MSGDATA,There is still room for improvement.,Есть куда расти.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,One step at a time...,Шаг за шагом...
+4,MSGDATA,One step at a time...,"Похоже, это ещё один шаг вперёд."
 4,MSGDATA,I've no time to idle.,Нет времени на праздность.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I will get stronger yet!,Я стану ещё сильнее!
 4,MSGDATA,I won't stop marching onward.,Я не перестану двигаться вперёд.
 4,MSGDATA,"With each kill, more monstrous...",Всё чудовищнее с каждым убийством...
-4,MSGDATA,I'm not done yet.,На этом я не остановлюсь
+4,MSGDATA,I'm not done yet.,"Вы же не думаете, что я на этом остановлюсь?"
 4,MSGDATA,The weak fall. The strong live.,"Слабые умирают, сильные живут... 
 Реальность битвы."
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I still have a long way to go.,Мне предстоит ещё долгий путь.
+4,MSGDATA,I still have a long way to go.,Мне ещё предстоит долгий путь.
 4,MSGDATA,Not my goal but a means to an end.,"Это не моя цель, но средство её достижения."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Greatness awaits me.,Меня ждёт величие.
 4,MSGDATA,Greatness awaits me.,Меня ждёт величие.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,It's simple logic.,Опыт ведёт к росту — это логично.
+4,MSGDATA,It's simple logic.,Опыт ведёт к саморазвитию — это логично.
 4,MSGDATA,Battle does have its benefits.,Постоянные битвы делают сильнее... это тоже логично.
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I'm just gettin' started!,Я могу стать ещё сильнее!
@@ -197626,8 +197584,8 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,I have improved.,Теперь я лучше.
 4,MSGDATA,Strength never betrays.,Сила не предаст.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I have so far left to go.,Предстоит ещё многое.
-4,MSGDATA,I'm getting closer to my goals.,Я стал немного ближе к своей цели.
+4,MSGDATA,I have so far left to go.,Мне ещё далеко до идеала.
+4,MSGDATA,I'm getting closer to my goals.,Стал ли я хоть немного ближе к своей цели?
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Guess I've gotten better.,"Наверное, улучшение есть."
 4,MSGDATA,I sense an improvement.,"Я стал немного сильнее, а?"
@@ -197657,7 +197615,7 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,Is this power really mine?,Действительно ли эта сила моя?
 4,MSGDATA,I'm really gaining confidence.,Я чувствую себя увереннее.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,I think... Yeah. I'm definitely tougher.,Я думаю... Да. Я определенно крепче.
+4,MSGDATA,I think... Yeah. I'm definitely tougher.,"Похоже, я стала чуточку сильнее."
 4,MSGDATA,"Hm, yep. I'm stronger now.",А я как будто снова стала сильнее!
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,I'm aiming high.,Я целюсь далеко.
@@ -197891,7 +197849,7 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,I'm not setting a very good example.,Я подаю не очень хороший пример...
 4,MSGDATA,Not my best.,Не лучший результат.
 4,MSGDATA,$NONE,$NONE
-4,MSGDATA,That won't do at all.,Так не пойдёт.
+4,MSGDATA,That won't do at all.,Так никуда не годится... Обидно.
 4,MSGDATA,It's not enough!,Этого недостаточно!
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Slow and steady.,"Медленно, но верно."
@@ -197958,7 +197916,7 @@ battle through.","Мы на полпути к цели... Я не могу зд�
 4,MSGDATA,I won't let this hold me back.,Я не буду унывать...
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Oh dear. Maybe I was too lazy.,"Ой, что-то я совсем обленилась..."
-4,MSGDATA,Not quite what I'd hoped for.,"Не то, на что я надеялась."
+4,MSGDATA,Not quite what I'd hoped for.,"Это не совсем то, на что я надеялась."
 4,MSGDATA,$NONE,$NONE
 4,MSGDATA,Can I get a do-over?,А можно по-другому?
 4,MSGDATA,I got cocky.,"Это трудный путь, да?"
